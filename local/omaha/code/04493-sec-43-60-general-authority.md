@@ -1,0 +1,11 @@
+# Sec. 43-60. General authority.
+
+The building board of review shall have the authority to review and, by affirmative vote of a majority of the members present at any public hearing, sustain, reverse, change or modify any decision of the building official relating to questions concerning methods of building, use of processes, and devices, strength and character of construction, and such other questions of like kind and character as may arise between the building official and the individual(s) aggrieved by the decision of the building official. The building board of review shall have the authority to rule on the suitability of alternate materials and methods of construction, and to rule on matters related to sign, awning and fence construction, house moving, and building wrecking.
+
+(a) Modifications. Before reversing the decision of the building official or granting a modification of this chapter or the city’s building code, the building board of review shall first find that a special individual reason makes the strict letter of this chapter or the city’s building code impractical and that the modification is in conformance with the intent and purpose of this chapter and that such modification does not lessen any fire-protection requirements or any degree of structural integrity. The details of any action granting modifications shall be recorded and entered in the files of the permits and inspection division of the planning department.
+
+(b) Alternate materials, design and methods of construction. The building board of review may approve any such alternate, provided the board finds that the proposed design is satisfactory and complies with the provisions of this chapter and the city’s building code and that the mate-
+
+rial, method or work offered is, for the purpose intended, at least the equivalent of that prescribed in the city’s building code in suitability, strength, effectiveness, fire resistance, durability, safety and sanitation. The building board of review shall require that sufficient evidence or proof be submitted to substantiate any claims that may be made regarding its use. The details of any such action approving an alternate shall be recorded and entered in the files of the permits and inspection division.
+
+(Ord. No. 33582, § 1(43-60), 6-27-95)
