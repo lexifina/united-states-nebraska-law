@@ -1,0 +1,5 @@
+# Sec. 40-356. Purpose and scope of article.
+
+In the interests of public safety, and to protect life, limb and property, there are hereby set up and defined certain standards and qualifications requisite for the safe operation of certain machines or appliances used for the mechanical handling of materials of construction, and for the excavation of, or the handling and transfer of, or the grading, leveling, sloping or compacting of, earth or other materials, in, upon or about any building or other structure, or any public or private works, or the site thereof, during the construction, alteration, repair or demolition thereof. It is clearly understood that the improper or careless handling or manipulation of such machines or appliances may be a source of jeopardy to life or limb and the destruction of property. Nothing contained herein shall be construed as covering the operation of trucks used in the transfer of such materials, or other machines or appliances hereinafter exempted by this article.
+
+(Ord. No. 36424, § 1, 10-21-03)
