@@ -1,0 +1,7 @@
+# Sec. 23-76. Same—Initial procedure.
+
+(a) *Generally.* Any aggrieved employee shall have the right to discuss his grievance with such employee’s supervisor. After obtaining the point of view of the employee, the supervisor shall inform such employee of all relevant considerations. If the supervisor believes the employee has justification for continued dissatisfaction, the supervisor shall take immediate corrective action to the extent that such supervisor’s authority permits. In the event the supervisor lacks authority for corrective action or fails to find a solution satisfactory to the employee, the department head shall be promptly notified, and the responsibility for the satisfactory solution of the situation shall be transferred to that official. In arriving at a solution, the department head may consult with the director.
+
+(b) *Functional employees.* Functional employees who file a grievance shall receive an answer within ten working days by the functional employee’s supervisor. If an answer is not provided within said ten-day period, the functional employee in question may request a decision from his or her department director. If the department director fails to answer said grievance within ten working days from submission of same, the functional employee in question may refer the grievance to the director.
+
+(Code 1980, $\S 23-76$ ; Ord. No. 33679, $\S 1$ , 10-31-95; Ord. No. 35625, $\S 1$ , 6-19-01)
