@@ -1,0 +1,9 @@
+# Section 2.12. Ordinances.
+
+Every legislative act of the Council shall be by ordinance, and other acts, if so required by law, shall also be by ordinance. Every ordinance shall be offered in writing and signed by the elected official introducing it. The enacting clause of every ordinance shall be as follows: "Be it ordained by the City Council of the City of Omaha:". No ordinance shall contain more than one subject, and the same shall be clearly expressed in the title. No ordinance, except emergency ordinances enacted pursuant to section 2.13, shall be passed earlier than two weeks after its introduction or go into effect before fifteen days from the time of its passage, but in the case of ordinances not of a legislative character, the Council may provide by rule for an earlier effective date. There shall be three readings of every ordinance, which may be satisfied by the title being published on the printed agenda, at separate meetings and, if not read or considered at consecutive meetings, any postponement shall be to a date certain. There shall be opportunity provided for a public hearing at the same time as the second reading unless a different time shall be fixed at the first reading. At least three days before the public hearing, the title of the ordinance and a notice of the time and place of the public hearing shall be published at least once in the official newspaper. Every ordinance enacted shall, not later than ten days after its effective date, be published in the official newspaper, unless the Council shall waive this requirement and in lieu thereof direct the publication of only the title and a summary of the ordinance's contents.
+
+(Adopted by special election 5-15-84)
+
+*Editor’s note—See Resolution Number 2101, adopted July 12, 1960.*
+
+*Code references—General penalty for violation of Code, ordinances, § 1-10; legislation generally, § 2-41 et seq.; waiver of publication, § 2-41.*
