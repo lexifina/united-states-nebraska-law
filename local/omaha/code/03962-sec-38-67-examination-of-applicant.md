@@ -1,0 +1,5 @@
+# Sec. 38-67. Examination of applicant.
+
+Upon the filing of an application for a permit required by this division, the permits and inspection division shall transmit such application to the chief of police, who shall, without unnecessary delay, examine, or cause to be examined under his direction, the applicant concerning his knowledge of the provisions of this chapter, the traffic ordinances of the city and the laws of the state, with respect to the operation of motor vehicles. Such applicant shall demonstrate his skill and ability to operate a taxicab safely and shall furnish such other facts as will show the applicant to possess the necessary physical ability and faculties and the technical knowledge required to render such applicant capable of operating a taxicab. Said applicant shall be further examined concerning the geography of the city and his knowledge concerning streets and public places of the city. Such applicant may also be required to undergo a medical examination when such be deemed required or necessary by the chief of police.
+
+(Code 1980, § 38-67; Ord. No. 33760, § 12, 12-19-95)
