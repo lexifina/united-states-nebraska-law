@@ -1,0 +1,3 @@
+# Sec. 34-53. Work on major streets during winter months.
+
+The public works director, or his/her authorized representative, will review permit applications made for work to be done between December 1 and March 1 on major streets as defined in the current Continuing Omaha Area Transportation Study (COATS) Street and Highway Plan. He or she may require a written justification for the reason of doing the work during such period and will determine such restrictions as may be necessary to assure that traffic will be adequately served for the duration of the street work. (Code 1980, § 34-53; Ord. No. 34464, § 1, 2-3-98)
