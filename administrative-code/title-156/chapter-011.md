@@ -1,0 +1,7 @@
+# Title 156 - PUBLIC AND COMMERCIAL BUILDINGS AND FACILITIES, Chapter 11 - EFFECTIVE DATE
+
+TITLE 156 - STATE FIRE MARSHAL MULTI-FAMILY DWELLINGS
+
+CHAPTER 11 - EFFECTIVE DATE
+
+001 . These regulations shall apply to plans submitted for review on or after October 1, 1998.
