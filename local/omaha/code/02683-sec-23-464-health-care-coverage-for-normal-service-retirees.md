@@ -1,0 +1,5 @@
+# Sec. 23-464. Health care coverage for normal service retirees.
+
+The city shall provide health care coverage to CMPTEC employees who retire on a normal service retirement as set forth in section 23-408.
+
+(Ord. No. 35625, § 1, 6-19-01)
