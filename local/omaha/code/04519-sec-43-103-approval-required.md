@@ -1,0 +1,5 @@
+# Sec. 43-103. Approval required.
+
+Work shall not be done beyond the point indicated in each successive inspection without first obtaining the approval of the building official. The reinforcing steel or structural framework of any part of any building or structure shall not be covered or concealed without first obtaining the approval of the building official. The building official, upon notification, shall make the requested inspections and shall either indicate that such portion of the construction is satisfactory and complete, or shall notify the permit holder or an agent of the permit holder if he/she fails to comply with this Code or the building code. Any portions which do not comply shall be corrected and such portion shall not be covered or concealed until authorized by the building official.
+
+There shall be a final inspection and approval of all buildings, structures or other construction work authorized by a building permit. Said final inspection shall be made upon completion of the work and prior to occupancy or use. (Ord. No. 33582, $\S$ 1(43-103), 6-27-95)
