@@ -1,0 +1,7 @@
+# Sec. 22-47. Review of benefits.
+
+The board of trustees may at any time review the disability pension benefits of any former employee in the light of economic conditions. In the event that such employee presents a case of extreme economic hardship, the board of trustees may authorize payment of all medical expenses of such employee in addition to the disability pension received by such employee.
+
+The board of trustees is hereby authorized and empowered and may open for rehearing any case where a former city employee has been denied an application for a service-connected disability pension, which application had been previously heard by an administrative official of the city, an administrative board of the city, or a court of law, upon presentation of new evidence to prove his injury or illness is service-connected. Upon proof that such injury or illness is service-connected the board of trustees may grant said former city employee a disability pension in the amount authorized by law at the time of the service-connected incident causing the injury or illness. The disability pension granted by the board of trustees shall commence the date said disability pension is granted by the board of trustees and shall not be retroactive to the date of the service-connected accident causing the injury or illness.
+
+(Code 1980, § 22-47; Ord. No. 35624, § 1, 6-19-01; Ord. No. 35883, § 15, 3-12-02)
