@@ -1,0 +1,5 @@
+# Sec. 22-49. Transfer or receipt of assets upon merger.
+
+The board of trustees may authorize the city comptroller, as administrative head of the system, and county treasurer, as ex officio city treasurer, to transfer assets of the fund to the retirement system or plan of another political subdivision upon a merger of services pursuant to state law, for the purpose of permitting the members of the system who are transferred to the employ of such political subdivision to purchase service credit in the retirement system or plan of such political subdivision. The board of trustees may also accept assets of a retirement system or plan of another political subdivision upon a merger of services pursuant to state law, for the purpose of permitting the members of such retirement system or plan who are transferred to the employ of the city to purchase service credit in the system. Any such transfer or receipt of assets shall be in conformance with state law.
+
+(Ord. No. 34562, § 1, 6-9-98; Ord. No. 35624, § 1, 6-19-01)
