@@ -1,0 +1,3 @@
+# Sec. 23-4. Amendment of chapter.
+
+Amendments and revisions of the provisions of this chapter not inconsistent with the Charter may be initiated by the director or the personnel board. The personnel board shall conduct public hearings and shall approve or reject such amendments or revisions in whole or in part and with or without modifications, and transmit them with recommendations to the city council for its consideration and legislative action. In the enactment of any amendments or revisions to these rules, the council may not enact legislation at variance with that recommended by the personnel board unless at least five councilmembers vote to do so. (Code 1980, § 23-4; Ord. No. 35625, § 1, 6-19-01)
