@@ -1,0 +1,3 @@
+# Sec. 22-92. Indemnification of trustees.
+
+The city shall defend and hold the board of trustees and/or any member of the board harmless from any claim brought against it and/or its members for any acts by a member of the board committed in a good faith attempt to comply with any articles and sections or subsections of the police and fire retirement system and of the Omaha Municipal Code. Payment shall include reasonable personal expenses incurred in defending the claim and shall include the authorized cost of retaining personal legal advice or representation with prior approval of the board. (Code 1980, § 22-93; Ord. No. 33310, § 1, 6-21-94; Ord. No. 35624, § 1, 6-19-01)
