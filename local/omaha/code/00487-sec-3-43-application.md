@@ -1,0 +1,5 @@
+# Sec. 3-43. Application.
+
+Any person desiring to engage, as principal, either in the business of a billposter for hire, or in the business of distributing commercial or noncommercial handbills for hire, shall make written application to the permits and inspections division upon a form or forms provided for such purpose for a permit therefor. Such form shall contain, among other things that may be required, the name of the applicant, the business address, and a brief description of the nature of the business to be conducted by the applicant, the probable number of agents and employees so to be engaged, together with a general description of the handbill or pamphlet or other material to be distributed, the location or area in which such distribution is to be conducted, and the period for which such permit is requested. The application shall state that the applicant shall comply with all provisions of the Omaha Municipal Code prohibiting littering, and that the applicant shall prevent littering, by reason of such distribution, for a distance of 150 feet in all directions from the point of distribution.
+
+(Code 1980, § 3-43; Ord. No. 33779, § 4, 1-9-96)
