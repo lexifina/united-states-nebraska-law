@@ -1,0 +1,9 @@
+# Sec. 22-89. Concurrent workers' compensation benefits.
+
+In the event that any member or person, receiving a pension or eligible to receive a pension under this article, shall also be entitled to receive compensation from the city under any workers' compensation act or similar law, excluding awards for medical, hospital or burial expenses, where the same happening gives rise to both compensa-
+
+tion and a pension, then the provisions of this article are modified to the extent that such person shall not be entitled to a full pension from the city during the period such workers' compensation is payable. When, pursuant to the provisions of this section, a member is receiving or qualifies to receive both a disability pension and workers' compensation benefits, then the pension shall be reduced by the workers' compensation benefit times the percentage amount of the city's contribution to this system, as established by a ratio between the city's contribution and the employee's contribution. The date upon which the disability pension is granted shall be utilized for determining the contribution rate between the city and the employee.
+
+Should a lump sum settlement be made under the provisions of the workers' compensation law, in favor of either a disabled member of the departments, a widow or widower or minor children, under any circumstance or condition related to or connected with pension rights of members of either department, then in that event any pension granted shall become inoperative and no payments by way of pension shall be made until said lump sum award or settlement shall have been liquidated in its entirety on the basis of equal monthly allowances not to exceed 50 percent of the monthly pension allowance.
+
+(Code 1980, § 22-89; Ord. No. 33309, § 1, 6-21-94; Ord. No. 35624, § 1, 6-19-01)
