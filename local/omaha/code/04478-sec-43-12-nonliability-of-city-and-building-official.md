@@ -1,0 +1,7 @@
+# Sec. 43-12. Nonliability of city and building official.
+
+The building official charged with the enforcement of this chapter, acting in good faith and without malice in the discharge of the duties required by this chapter or other pertinent law or ordinance, shall not thereby be rendered personally liable for damages that may accrue to persons or property as a result of an act or by reason of an act or omission in the discharge of such duties. A suit brought against the building official or employee because of such act or omission performed by the building official or employee in the enforcement of any provision of such codes or other pertinent laws or ordinances implemented through the enforcement of this chapter or enforced by the code enforcement agency shall be defended by this jurisdiction until final termination of such proceedings, and any judgment resulting therefrom shall be assumed by this jurisdiction.
+
+This chapter and the city’s building code shall not be construed to relieve from or lessen the responsibility of any person owning, operating or controlling any building or structure for any damages to persons or property caused by defects, nor shall the code enforcement agency or its parent jurisdiction be held as assuming any such liability by reason of the inspections authorized by this Code or any permits or certificates issued under this Code.
+
+(Ord. No. 33582, § 1(43-12), 6-27-95)
