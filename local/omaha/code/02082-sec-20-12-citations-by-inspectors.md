@@ -1,0 +1,5 @@
+# Sec. 20-12. Citations by inspectors.
+
+Inspectors employed by the city and charged with the enforcement of fire, health, safety, or constructional technical codes shall be authorized to issue criminal citations for violations of such codes, to the extent allowed by state law. It is the intent of this section that compliance with applicable codes be achieved by traditional means of inspection, notification, granting of reasonable time to comply, and reinspection. Criminal citations under this section of an owner, agent, occupant or person in possession, charge or control shall be issued only after reasonable means to gain compliance have failed or, with proper justification, at the discretion of the director of the applicable department. Prior to the issuance of a citation, the review of each case individually will be made by the chief housing inspector and brought to the planning director who will give the final decision as to whether it should be issued or not. At the end of the first year of the existence of this ordinance, the planning director will provide the city council with a full review of the impact of the ordinance.
+
+(Ord. No. 34623, § 1, 7-28-98)
