@@ -1,0 +1,5 @@
+# Sec. 5-124. Bond or public liability insurance.
+
+Before a permit to conduct a street exhibition, display, festival and show shall be issued, the applicant shall file with the city a bond in the sum not less than $25,000.00 and not more than $100,000.00 with good and sufficient corporate surety, approved as required by city ordinances, conditioned, among other things, to indemnify the city against any lawsuits brought or judgments obtained against the said city, or any of its officials or employees, and to hold the same harmless from any costs or expense occasioned by any injury or casualty happening to any person, persons, or property, real or personal, either directly or indirectly, through or resulting from the conduct of such street exhibition, display, festival or show. Public liability and property damage insurance in an amount from $1,000,000.00 but not to exceed $5,000,000.00 may be filed in lieu of the bond required hereby.
+
+(Code 1980, § 5-124; Ord. No. 33763, § 5, 12-19-95)
