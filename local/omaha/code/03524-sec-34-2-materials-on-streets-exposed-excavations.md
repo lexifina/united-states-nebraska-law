@@ -1,0 +1,5 @@
+# Sec. 34-2. Materials on streets; exposed excavations.
+
+It shall be unlawful for any person to place or leave any pile of lumber, wood or other material or things upon any street in the city, or to excavate any lot or part of lot contiguous to any sidewalk and to leave the same open and exposed in such manner as to endanger the safety of persons passing along any street, avenue, alley or sidewalk; provided that no prohibition herein contained shall apply to the piling of building materials in the streets when the proper permit has been obtained and precautions observed as provided in the city’s building code. Further, it shall be unlawful for any person or agency, other than police or fire authorities or the Nebraska Department of Roads, to close all or any part of a traffic lane on any street or alley without approval of the city traffic engineer. Emergency lane restrictions are exempted provided that the emergency meets the requirements in section 34-52 and a permit is obtained as provided herein. Short term lane restrictions for city or utility maintenance operations are also exempted.
+
+(Code 1980, § 34-2; Ord. No. 34464, § 1, 2-3-98)
