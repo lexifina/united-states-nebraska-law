@@ -1,0 +1,12 @@
+# Sec. 23-208. Scoring of examination results.
+
+(a) Generally accepted measurement techniques and procedures shall be used in scoring the results of examinations and determining the relative standings of the competitors. Minimum pass/fail points by which eligibility may be achieved shall be set by the director. The final examination grades may be based upon all factors of the examinations, including educational requirements, experience, quality and length of service, where applicable, and other pertinent information. The final earned score and ranking on the eligibility list shall be determined by adding the scores on the parts of the examination using the weights determined by the director, or as otherwise identified herein, and identified on the posting. Any part of the examination process may be administered as a pre-condition to continuing in the examination process, and not receive any weight in computing the final score, with the exception of promotional exams for sworn positions in the police and fire departments, for which scores on all phases of the examination process will be taken into account in the final score. All competitors shall be required to obtain at least a minimum rating in each part of the examination in order to receive a final passing grade or to be considered for the remaining parts of the examination.
+
+(b) When a rating of experience and training forms a part of an examination, the director shall develop such procedures for the evaluation of those factors as will serve to assist in the selection of the best qualified candidates. These procedures
+PERSONNEL
+
+may take into consideration the quality, recency and amount of experience, and the job-relatedness and amount of training.
+
+(c) No candidate shall be placed on an eligibility list who has not attained a final passing score. The pass/fail point shall be established by the director based on professionally accepted methods of establishing test pass/fail points. For those examinations having a pass/fail point, candidates shall be advised of the pass/fail point prior to the administration of the examination. Nothing contained in this section shall require that all applicants achieving scores above the pass/fail point be required to participate in subsequent examination processes or be placed on a list of eligibles, where sound testing principles would indicate that such action is not appropriate.
+
+(Ord. No. 35185, § 1, 4-4-00)
