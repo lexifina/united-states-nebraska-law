@@ -1,0 +1,5 @@
+# Sec. 33-109. Same—Notice.
+
+The city clerk shall notify, or cause to be notified, by certified mail, every occupant of any building on any property or the owner of record of any property and an officer of any neighborhood association, registered with the city planning department, representing owners, all within 300 feet of the location for which a permit has been requested under the provisions of this division that a hearing thereon has been set before the city council. The notice shall state therein the date, time and purpose of such hearing, and shall be mailed not less than 14 days prior to the date of hearing. The city clerk shall publish such notice in the official newspaper of the city not less than 14 days prior to the date set for the hearing. Failure to send notice by mail to any such property owner where the address of such owner is not recorded, or to any occupant or neighborhood association officer, where an address or occupant is unknown, shall not invalidate any proceedings in connection with the application. Any other notice as may be deemed desirable and practical may be given.
+
+(Code 1980, $\S 33-109$ ; Ord. No. 37383, $\S 1, 5-23-06$ )
