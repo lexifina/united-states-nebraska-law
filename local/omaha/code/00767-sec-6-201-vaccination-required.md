@@ -1,0 +1,7 @@
+# Sec. 6-201. Vaccination—Required.
+
+(a) Excepting mini-pigs as defined in article XI of this chapter, every animal required to be licensed by this chapter shall be vaccinated against rabies within 30 days after they have reached three months of age, one year after initial vaccination, and thereafter triennially, according to vaccine manufacturers' guidelines. Unvaccinated animals acquired or moved into the state must be vaccinated within 30 days after purchase or arrival, unless under three months of age as specified above.
+
+(b) An animal is currently vaccinated if the initial rabies vaccine was administered at least 28 days previously or booster vaccinations have been administered in accordance with the manufacturer's guidelines. Regardless of the age of the animal at initial vaccination, a booster vaccination shall be administered one year later. If a previously vaccinated animal is overdue for a booster, it shall be revaccinated.
+
+(c) An owner or keeper of any animal required to be licensed by this chapter to be vaccinated by a licensed veterinarian is exempt from the requirements of this section if a medical reason exists that precludes the vaccination of the animal. To qualify for this exemption, the owner or keeper must have a written statement signed by a licensed veterinarian that includes a description of the animal and the medical reason that precludes the vaccination. (Ord. No. 36463, § 2, 12-16-03; Ord. No. 37945, § 4, 12-18-07)
