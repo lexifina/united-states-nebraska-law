@@ -1,0 +1,5 @@
+# Sec. 6-207. Same—Proof of immunization; redemption of quarantined animal.
+
+Any owner or harborer of any animal who claims, asserts, or states that such animal has been immunized in accordance with section 6-201, and is unable to produce a certificate of health and immunization against rabies issued by a licensed veterinarian, shall immediately comply with the provisions of section 6-206, or be subject to the penalties provided in this chapter. It shall be lawful for the authority or agent of the authority to destroy any animal that has been impounded for observation after the period of observation has expired unless the owner shall, within 72 hours after notice has been given, redeem such animal by paying the expense incident to such impounding, observation, or treatment. It shall be illegal for the authority to release any animal held for observation to anyone but the owner of the animal prior to the expiration of the period of observation.
+
+(Ord. No. 36463, § 2, 12-16-03; Ord. No. 37945, § 5, 12-18-07)
