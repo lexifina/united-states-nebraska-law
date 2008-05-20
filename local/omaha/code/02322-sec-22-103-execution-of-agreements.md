@@ -1,0 +1,7 @@
+# Sec. 22-103. Execution of agreements.
+
+The mayor is hereby authorized and directed to enter into such contracts and make such agreements and stipulations, and modifications thereof, with the administrator of said system in and for the state, or such other state agency for the purpose that may hereafter be designated or created, as may be deemed necessary or expedient by said administrator, or other state agency authorized in the premises, as the case may be, or as required by general law, state or federal, or any applicable regulations of said state or federal agency, to extend the benefits and protection of such system to the eligible employees of this city, their dependents and survivors. Such contracts, agreements or stipulations, and modifications thereof, shall be executed in duplicate by the mayor, and attested by the signature of the city clerk with the seal of the city attached thereto, with one copy thereof to be filed with and become a part of the permanent records of such municipality. Such agreement shall be made retroactive to January 1, 1956, in all respects. (Code 1980, § 22-102; Ord. No. 35624, § 1, 6-19-01; Ord. No. 38112, § 19, 5-20-08)
+
+*Editor’s note—Ord. No. 38112, § 19, adopted May 20, 2008, renumbered art. IV, §§ 22-101—22-109 as §§ 22-102—22-110. The historical notation has been retained with the amended provisions.
+
+State law reference—Social security, R.R.S. 1943, § 68-601 et seq.
