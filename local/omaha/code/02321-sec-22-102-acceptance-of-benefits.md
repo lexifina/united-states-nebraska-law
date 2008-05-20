@@ -1,0 +1,3 @@
+# Sec. 22-102. Acceptance of benefits.
+
+The city hereby accepts for itself and on behalf of its officials, appointees and employees, except such as are hereinafter excluded from the provisions hereof, their dependents and survivors, the benefits and provisions of the federal old-age and survivors insurance system, hereinafter designated the "system," as authorized by R.R.S. 1943, §§ 68-601—68-632. The term "employee" as used herein shall mean an employee as defined by said social security act and shall include both officers and appointees of this city. (Code 1980, § 22-101; Ord. No. 35624, § 1, 6-19-01; Ord. No. 38112, § 19, 5-20-08)
