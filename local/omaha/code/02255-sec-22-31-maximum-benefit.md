@@ -1,0 +1,9 @@
+# Sec. 22-31. Maximum benefit.
+
+Effective for calendar years (which shall be the limitation year) ending on and after December 31, 2002, the maximum annual benefit for any calendar year shall not exceed $160,000.00 as indexed for inflation. For calendar years ending prior to 2002 and beginning in and after 1995, the maximum annual benefit for any calendar year shall not exceed $ 90,000.00 as indexed for inflation. For calendar years beginning before 1995, the maximum annual benefit for any calendar year may not exceed the lesser of $90,000.00 as indexed for inflation or 100 percent of the member’s average annual compensation for his or her high three years.
+
+For purposes of this provision only, compensation shall mean the wages and other amounts reported by the city for an employee in the "Wages, Tips and Other Compensation" box on Form W-2. Effective January 1, 2000, compensation shall include qualified transportation fringe benefits excluded from an employee’s income under Internal Revenue Code Section 132(f)(4). Compensation, as defined in this section, shall be limited in accordance with section 22-50. Effective for calendar years beginning on and after January 1, 2008, for purposes of this section, post-severance compensation shall not be included in determining compensation, and the final regulations issued under Internal Revenue Code Section 415 shall apply. The provisions of Internal Revenue Code section 415 and the Treasury Regulations thereunder as then in effect, including any cost of living adjustments,
+
+are incorporated herein by this reference. Any pension payable under this system may be reduced to the extent necessary to comply with Internal Revenue Code section 415. In the event a reduction is required due to a member’s receipt of benefits from another system maintained by the city, such reduction shall be made to benefits otherwise payable from this system.
+
+(Ord. No. 36111, § 4, 12-10-02; Ord. No. 38342, § 3, 1-13-09)
