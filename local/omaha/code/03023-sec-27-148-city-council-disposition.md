@@ -1,0 +1,4 @@
+# Sec. 27-148. City council disposition.
+
+After review and recommendation by the applicable board, the application and all recommendations shall be forwarded to the city council. The city council shall review and hold a public hearing on the application. The city council shall thereafter by ordinance approve, deny, or approve with conditions the application. If the application is approved by the city council, the planning department shall notify all affected city departments of the naming or renaming. If a street is proposed to be named or renamed to a name not already authorized nor listed under chapter 34 of this Code, such naming or renaming shall not become effective until the adoption of an ordinance to amend the street lists or other provisions of such chapter in conformity therewith.
+(Ord. No. 38803, § 1, 8-24-10)
