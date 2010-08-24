@@ -1,0 +1,31 @@
+# Sec. 19-808. Administration of article; miscellaneous provisions.
+
+(a) *Administration by director.* The administration of the provisions of this article is hereby vested in the director, who shall prescribe forms and reasonable rules and regulations in conformity with this article for the making of returns, for the ascertainment, assessment, and collection of the tax imposed hereunder, and for the proper administration and enforcement hereof. Duties of the director may be performed by any qualified deputy or other person designated by the director.
+
+(b) *Notices.* It shall be sufficient for the purpose of this article that any notices required to be given to the taxpayer be in writing and personally delivered or mailed to the taxpayer’s last-known address.
+
+(c) *Duty to keep books and records.* It shall be the duty of every taxpayer to keep and preserve suitable records and other such books or accounts as may be necessary to determine the amount of tax for which he/she is liable hereunder.
+
+(1) Records of the gross revenue by which this tax is measured shall be kept separate and apart from the records of other sales or receipts in order to facilitate the examination of books and records as necessary for the collection of this tax.
+
+(2) It shall be the duty of every such taxpayer to keep and preserve for a period of three years all such books, invoices and other
+records, which shall be open for examination at any time by the director or his/her
+
+duly authorized agents. If such person keeps or maintains his/her books, invoices, accounts and other records, or any thereof, outside of the state, upon demand by the director he/she shall make the same available at a suitable place within the state, to be designated by the director, for examination, inspection and audit by the director or his/her duly authorized agents.
+
+(3) The director, in his/her discretion, may make, permit or cause to be made the examination, inspection or audit of books, invoices, accounts and other records so kept or maintained by such person outside of the state at the place where same are kept or maintained or at any place outside the state where the same will be made available, provided such person shall have entered into a binding agreement with the city to reimburse it for all costs and expenses incurred by it in order to have such examination, inspection or audit made in such place.
+
+(d) Investigation of taxpayer’s books. For the purpose of ascertaining the correctness of a return, or for the purpose of determining the amount of tax due from any person, the director, or his/her duly authorized deputies, may hold investigations and hearings concerning any matters covered by this article; and may examine any relevant books, papers, records or memoranda of any such person; and may require the attendance of such person, or any officer or employee of such person, or of any person having knowledge thereof; and may take testimony and require proof for his/her information. The director and his/her duly authorized deputies shall have power to administer oaths to such persons.
+
+(e) Sale of business. Whenever any taxpayer sells his/her restaurant or drinking place business or quits engaging in a restaurant or drinking place business, any tax payable under this article shall become immediately due and payable and the taxpayer shall immediately make a report and pay the tax due.
+
+(f) Status of unpaid tax in bankruptcy and receivership. Whenever the business or property of any taxpayer subject to this article is placed in receivership, bankruptcy or assignment for the benefit of creditors, or seized under distraint for property taxes, all taxes, penalties and interest imposed by this article and for which the taxpayer is in any way liable under the terms of this article shall be a prior and preferred lien against all the property of the taxpayer, except as to preexisting claims or liens of a bona fide mortgagee, pledgee, judgment creditor or purchaser whose rights shall have attached prior to the filing of the notice as hereinafter provided on the property of the taxpayer, other than the goods, stock-in-trade, and business fixtures of such taxpayer; and no sheriff, receiver, assignee or other officer shall sell the property of any person subject to this article under process or order of any court without first ascertaining from the director the amount of any taxes due and payable under this article; and, if there be any such taxes due, owing and unpaid, it shall be the duty of such officer to first pay the amount of such taxes out of the proceeds of such sale before making payment of any moneys to any judgment creditor or other claimants of whatsoever kind or nature, except the costs of the proceedings and other preexisting claims or liens as above provided.
+
+(g) Release of liens. The tax imposed by this article, together with the interest and penalties herein provided and the costs of collection which may be incurred, shall be and, until paid, remain a first and prior lien, except as otherwise provided by constitution or statute, superior to all other liens, on all the merchandise, furniture and fixtures, tools and equipment of the taxpayer within the city, and may be foreclosed by seizing under distraint and sale of so much of said merchandise, furniture and fixtures, tools and equipment as may be necessary to discharge the lien. The lien created by this article shall apply only to tax obligations hereafter incurred. Any lien for taxes as shown on the records of the county clerks and recorders as herein provided shall, upon the payment of all taxes, penalties and interest covered thereby, be released by the director in the same manner as mortgages or judgments are released.
+$\S$ 19-808
+
+OMAHA CODE
+
+(h) Statute of limitations. Any suit for collection of any taxes imposed by this article or for any interest thereon or penalties with respect thereto shall be instituted, or any other action to collect the same shall be commenced, or any notice of lien shall be filed in accordance with Nebraska law. The taxpayer and the director may agree in writing to an extension of any limitation and the period so agreed on may be extended by subsequent agreements in writing.
+
+(Ord. No. 38791, § 1, 8-24-10)
