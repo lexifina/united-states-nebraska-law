@@ -1,0 +1,20 @@
+# Sec. 22-82. Same—Death of retired or eligible member.
+
+Upon the death of any member of the system who has retired or who is eligible to be retired pursuant to the provisions of this article, his widow or her widower, subject to the proviso hereinafter contained, shall receive and she or he shall be paid a monthly pension equal to 75 percent of the monthly pension that the member was receiving or was eligible to receive at the time of his or her death.
+
+Upon the death of any police member of the system hired after January 1, 2010 who has retired pursuant to the provisions of this article, his widow or her widower, subject to the proviso hereinafter contained, shall be paid a monthly pension equal to 50 percent of the monthly pension that the police member was receiving at the time of his or her death.
+
+Upon the death of any police management member of the system initially hired as a police officer after January 1, 2010 who has retired pursuant to the provisions of this article, his widow or her widower, subject to the proviso hereinafter contained, shall be paid a monthly pension equal to 50 percent of the monthly pension that the police management member was receiving at the time of his or her death.
+
+Upon the death of any fire member, occurring on or after July 1, 2005 but before July 1, 2006, who retired, or who is eligible to retire, on or after July 1, 2005 but before July 1, 2006, or upon the death of any fire management member, occurring on or after January 1, 2005 but before January 1, 2006, who retired, or who is eligible to retire, on or after January 1, 2005 but before January 1, 2006, the widow or widower of such member, shall receive a monthly pension equal to 80 percent of the monthly pension that the member was receiving or was eligible to receive at the time of his or her death.
+
+Upon the death of any fire member, occurring on or after July 1, 2006 but before July 1, 2007, who retired, or who is eligible to retire, on or after July 1, 2006 but before July 1, 2007, or upon the death of any fire management member, occurring on or after January 1, 2006 but before January 1, 2007, who retired, or who is eligible to retire, on or after January 1, 2006 but before January 1, 2007, the widow or widower of such member, shall receive a monthly pension equal to 85 percent of the monthly pension that the member was receiving or was eligible to receive at the time of his or her death.
+
+Upon the death of any fire member occurring on or after July 1, 2007, who had retired, or who is eligible to retire, on or after such date, or upon the death of any fire management member, occurring on or after January 1, 2007, who had retired, or who is eligible to retire, on or after such date, the widow or widower of such member, shall receive a monthly pension equal to 90 percent of the monthly pension that the member was receiving or was eligible to receive at the time of his or her death.
+
+Upon the death of any fire management member of the system initially hired as a firefighter after January 1, 2012 who has retired pursuant to the provisions of this article, his widow or her widower, subject to the proviso
+hereinafter contained, shall be paid a monthly pension equal to 50 percent of the monthly pension that the fire management member was receiving at the time of his or her death.
+
+Such monthly pension shall be paid to the widow or widower of a deceased retired member, or one eligible to retire, as long as he or she shall remain his widow or her widower, and upon his or her remarriage all rights to such widow’s or widower’s pension shall terminate forever; provided, however, that such widow or widower shall have been legally married to the deceased member at least one full year prior to his or her death. The benefits provided in this section shall cease upon the earlier of the remarriage or death of the widow or widower.
+
+(Code 1980, § 22-82; Ord. No. 35624, § 1, 6-19-01; Ord. No. 38112, § 10, 5-20-08; Ord. No. 38917, § 8, 12-21-10; Ord. No. 39078, § 19, 7-26-11; Ord. No. 39422, § 19, 8-14-12)
