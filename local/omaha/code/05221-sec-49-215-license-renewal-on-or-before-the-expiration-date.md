@@ -1,0 +1,5 @@
+# Sec. 49-215. License renewal on or before the expiration date.
+
+All license renewals submitted on or before March 31 after the date of expiration shall be granted without a re-examination unless an affidavit or other evidence deemed sufficient by the plumbing board are filed alleging the licensee is incompetent or otherwise not entitled to renewal. Should such evidence be submitted to the plumbing board, the license holder shall receive prior written notice of the board hearing at which evidence shall be presented demonstrating the license holder’s incompetence, willful breach of this chapter’s provisions or other such violation of this Code or lawful board requirements. Should the plumbing board determine during such hearing the license should not be renewed, the license renewal shall not be granted until the applicant passes the applicable licensing examination. If during the hearing the board should determine to suspend or revoke the license, the license may only be reinstated as allowed in section 49-217.
+
+(Ord. No. 40524, § 1, 10-20-15)
