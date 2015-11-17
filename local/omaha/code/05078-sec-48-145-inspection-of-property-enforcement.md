@@ -1,0 +1,3 @@
+# Sec. 48-145. Inspection of property; enforcement.
+
+The superintendent of the permits and inspection division (“building official”) or their designated representative(s) are authorized to investigate and enforce this division and are hereby authorized and directed to make complaint-initiated inspections to determine the condition of property located within the city or within the three-mile extraterritorial jurisdiction in order to perform the duty of safeguarding the health, safety and welfare of the general public and in order to ascertain that property as described and addressed in this division is registered and maintained as required herein. (Ord. No. 40565, § 1, 11-17-15)
