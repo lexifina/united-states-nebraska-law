@@ -1,0 +1,5 @@
+# Sec. 48-161. Criminal violations; penalties.
+
+Any responsible party upon whom a duty is placed by the provisions of this division who shall fail, neglect, or refuse to perform such duty, or who shall violate a provision of this title shall be deemed guilty of a misdemeanor and upon conviction thereof shall be fined in any sum not to exceed $500.00 or be imprisoned in the county jail for a period not to exceed six months, or both, except that each person so convicted shall be fined in a sum of not less than $ 200.00 for the first offense, not less than $300.00 for a second offense, and not less than $ 400.00 for the third offense and each offense thereafter. The penalty herein provided shall be cumulative with and in addition to the revocation, cancellation, or forfeiture of any license, permit, or right elsewhere provided for or as provided by law. Each day that a violation of this title continues shall constitute a separate and distinct offense and shall be punishable as such.
+
+(Ord. No. 40565, § 1, 11-17-15)
