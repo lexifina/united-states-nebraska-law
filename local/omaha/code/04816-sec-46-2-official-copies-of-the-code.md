@@ -1,0 +1,5 @@
+# Sec. 46-2. Official copies of the code.
+
+That a certain document, three copies of which are on file in the office of the City Clerk of Omaha, being marked and designated as the International Fire Code, 2012 Edition, including appendix chapters B, C, D, E, F, G, H, I, and J, as published by the International Code Council, be and is hereby adopted as the Fire Code of the City of Omaha, in the State of Nebraska regulating and governing the safeguarding of life and property from fire and explosion hazards arising from the storage, handling and use of hazardous substances, materials and devices, and from conditions hazardous to life or property in the occupancy of buildings and premises as herein provided; providing for the issuance of permits and collection of fees therefor; and each and all of the regulations, provisions, penalties, conditions and terms of the said fire code on file in the office of the city clerk are hereby referred to, adopted, and made a part hereof, as if fully set out in this ordinance, with the additions, insertions, deletions and changes, prescribed in article II of this chapter.
+
+(Ord. No. 40601, § 1, 12-22-15)
