@@ -1,0 +1,3 @@
+# Sec. 15-40. Open packages on licensed premises.
+
+Except as otherwise permitted by law, it shall be unlawful for any person, except a licensee, manager or agent in charge of licensed premises, to carry into or have in his possession, on any license premises, any alcoholic liquors or alcoholic beverages in the original package, the seal of which has been broken or the original package opened, except beer; provided, however, this provision shall not apply to guests in hotel rooms or dining rooms and in premises where the primary business is serving of food, and where the sale, dispensing and serving of alcoholic liquors and alcoholic beverages is incidental thereto. (Code 1980, § 15-40; Ord. No. 41532, § 7, 8-14-18)
