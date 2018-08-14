@@ -1,0 +1,5 @@
+# Sec. 15-34. Appearance at hearing.
+
+It shall be the duty of every applicant for a new or renewal retail alcoholic liquor license or bottle club license, for a removal to a different location, or for permission to add to or delete from the licensed premises, to appear before the council on the date of the hearing upon the propriety of recommending such license to answer such questions as may be asked such applicant in determining the facts required by law and this chapter concerning the propriety of granting such license. An attorney may appear and testify on behalf of any applicant personally present at the hearing. At least one partner in a partnership applying for a license or at least one managing officer of a corporation applying for a license shall be present at the hearing. A failure to so appear without reasonable excuse may be grounds for denying such application. Failure to so appear shall not render the applicant amenable to the penalty provisions of this chapter. The applicant may present evidence, which shall be considered by the council in determining the propriety of granting the license.
+
+(Code 1980, § 15-34; Ord. No. 41532, § 6, 8-14-18)
