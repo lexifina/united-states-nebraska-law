@@ -1,0 +1,59 @@
+## Lincoln Municipal Code
+
+### Title 26 LAND SUBDIVISION
+
+#### Chapter 26.31 ENFORCEMENT
+
+Contents:
+
+- 26.31.010 Modification of Requirements.
+
+- 26.31.015 Coordinating Subdivision and Community Unit Plan, Planned Unit Development, Special Permit, and Use Permit.
+
+- 26.31.025 Review.
+
+- 26.31.030 Penalty.
+
+- 26.31.040 Sediment in Public Right-of-Way; Notice to Remove; Penalty.
+
+##### 26.31.010 Modification of Requirements.
+
+Whenever a lot , tract, or parcel of land is of such unusual size or shape or is surrounded by such development or unusual condition that the strict application of the requirements contained in these regulations would result in actual difficulties or substantial hardship or injustice, the subdivider may request a modification of such requirements. Such request shall be filed with the Planning Director and shall set forth the specific modification requested and all supporting reasons and documentation as to why the modification should be granted, how the public welfare will be preserved, and why the modification will not detract from the intent and spirit of these regulations. The Director shall distribute copies of the requested modification and the subdivider’s statement and accompanying data to other City departments and governmental agencies who are directly concerned with the proposed modification. Each department or governmental agency which is directly concerned with the proposed modification shall, within fifteen days from receipt of a copy of the requested modification, file with the Planning Director notice of its approval of the requested modification or a report stating why the modification should not be granted. Within thirty days from the filing of the request for modification, the Planning Director shall notify the subdivider in writing of the recommended approval or disapproval of the request. The request for modification will then be scheduled on the Planning Commission agenda for public hearing and action as provided below.
+
+- 1. The Planning Commission, after holding at least one public hearing on the requested modification, may, upon a finding that a lot, tract, or parcel of land is of such unusual size or shape or is surrounded by such development or unusual condition that the strict application of the requirements contained in these regulations would result in actual difficulties or substantial hardship or injustice, vary or modify such requirements so that the subdivider may develop the land in a reasonable manner, but so that at the same time, the public welfare and interests of the city and surrounding area are protected and the general intent and spirit of these regulations are preserved. Any aggrieved person or council member may appeal any action of the Planning Commission to the City Council by filing a notice of appeal with the City Clerk within fourteen days following the action of the Planning Commission. Upon receipt of the appeal by the City Council, the Council shall hold a public hearing thereon within thirty days from the date of appeal. Notice of the public hearing shall be given as provided in Section 26.11.036 . In exercising its appellate jurisdiction, the action appealed from shall be deemed advisory and the City Council may, after public hearing in conformity with the provisions of this title, make such decision as ought to be made. The minimum improvements set forth in Chapter 26.27 shall be required unless specifically and individually waived by the Planning Commission or City Council as provided above.
+
+- Any aggrieved person or council member may appeal any action of the Planning Commission to the City Council by filing a notice of appeal with the City Clerk within fourteen days following the action of the Planning Commission. Upon receipt of the appeal by the City Council, the Council shall hold a public hearing thereon within thirty days from the date of appeal. Notice of the public hearing shall be given as provided in Section 26.11.036 . In exercising its appellate jurisdiction, the action appealed from shall be deemed advisory and the City Council may, after public hearing in conformity with the provisions of this title, make such decision as ought to be made.
+
+- The minimum improvements set forth in Chapter 26.27 shall be required unless specifically and individually waived by the Planning Commission or City Council as provided above.
+
+Notwithstanding any provision to the contrary, the Planning Director may grant an extension of time to install improvements as provided below:
+
+Any request for an extension of time to install improvements (Extension of Time) as required in Title 26 shall be filed by the subdivider with the Planning Director. Such request shall set forth the specific improvement and length of time requested and all supporting reasons and documentation as to why the Extension of Time should be granted, how the public welfare will be preserved, and why the Extension of Time will not detract from the intent and spirit of the Land Subdivision Ordinance. The Planning Director shall distribute a copy of the requested Extension of Time and the applicant’s statement and accompanying data to other City departments who are designated as primarily responsible for the improvement for which the Extension of Time is sought. Such department shall, within fifteen days from receipt of a copy of the requested Extension of Time, file with the Planning Director notice of its director’s recommended approval of the requested Extension of Time or a report stating why the Extension of Time should not be granted. Within thirty days from the filing of the request for the Extension of Time, the Planning Director shall approve or deny the request and shall notify the subdivider in writing of the approval or denial of the request. If the Planning Director approves the request, the Extension of Time shall not exceed two years. The duration of the Extension of Time shall begin on the approval date. Prior to approval of the Extension of Time, the appropriate City department shall estimate the current cost to complete the improvement and the subdivider shall provide a new bond, escrow or security agreement in accordance with the requirements of Section 26.11.039 (g) to guarantee the installation of the required improvement.
+
+The Planning Director’s approval shall be posted on the Planning Department’s webpage. The Planning Director shall further submit a weekly report to the City Clerk of Extensions of Time approved by the Planning Director to be placed on the City Council agenda under Report of City Officers.
+
+Any council member or aggrieved person may appeal any approval or denial of an Extension of Time by the Planning Director to the Planning Commission by filing a notice of appeal within fourteen days following the date the action being appealed was approved by the Planning Director.
+
+Any aggrieved person or any person or group officially designated to participate in the administration of this title or any council member may appeal any action of the Planning Commission approving or denying an Extension of Time to the City Council by filing a notice of appeal with the City Clerk within fourteen days following the action of the Planning Commission.
+
+Upon receipt of an appeal as provided above, the Planning Commission or City Council, as appropriate, shall hold a public hearing thereon within thirty days from the date of the appeal. Notice of public hearing shall be given as provided in Section 26.11.036 . No decision of the Planning Commission or City Council shall be void or invalidated or affected in any way for any irregularity, defect, error, or failure on the part of the Planning Director to cause notice to be given to each owner of record.
+
+In exercising its appellate jurisdiction, the action appealed from shall be deemed advisory and the Planning Commission or City Council, as appropriate, shall take final action on the application. (Ord. 19333 §1; November 16, 2009: prior Ord. 19233 §4; April 20, 2009: Ord. 19173 §4; November 3, 2008: Ord. 18897 §4; March 12, 2007: Ord. 18634 §3; October 24, 2005: Ord. 18247 §1; September 22, 2003: Ord. 15211 §6; July 3, 1989: Ord. 13157 §71; June 29, 1981: Ord. 11370 §1; May 19, 1975).
+
+##### 26.31.015 Coordinating Subdivision and Community Unit Plan, Planned Unit Development, Special Permit, and Use Permit.
+
+A preliminary plat is not required whenever the tract to be subdivided is included in a community unit plan, planned unit development, special permit, or use permit. The approval of said community unit plan, planned unit development, special permit or use permit shall require that the tract to be subdivided conform to the requirements of this title, except that the approval may include a provision varying or modifying the requirements of this title so as to permit the coordinated development of a subdivision and a community unit plan, planned unit development, special permit, or use permit; provided the public welfare and interests of the city and surrounding area are protected and the general intent and spirit of the regulations preserved.
+
+The Planning Director shall be authorized to approve final plats submitted in accordance with a community unit plan, planned unit development, special permit, or use permit notwithstanding the fact that such plats require modifications to the requirements of this title if such modifications were specifically approved at the time of approval of the community unit plan, planned unit development, special permit, or use permit. (Ord. 18532 §2; April 25, 2005: prior Ord. 18502 §21; February 14, 2005: Ord. 16283 §1; December 14, 1992: Ord. 15211 §7; July 3, 1989: Ord. 13956 §22; September 17, 1984: Ord. 11370 §1; May 19, 1975).
+
+##### 26.31.025 Review.
+
+The Planning Commission shall review the land subdivision ordinance two years from the date of the adoption hereof and biennially thereafter for the purpose of evaluating its effectiveness and making recommendations as to possible amendments. Thirty days prior to such review, notice shall be sent to all city department heads in order that they may provide comments on the administration of this title. Review by the commission shall in no way affect the validity of this ordinance, nor any portion hereof. (Ord. 11370 §1; May 19, 1975).
+
+##### 26.31.030 Penalty.
+
+Any person upon whom a duty is placed by the provisions of this title who fails, neglects, or refuses to perform such duty or who shall violate any of the provisions of this title, shall be deemed guilty of a misdemeanor, and upon conviction thereof shall be fined in any sum not to exceed $100.00. Each day that a violation of this chapter continues shall constitute a distinct offense and shall be punishable as such. (Ord. 15930 §14; July 29, 1991: prior Ord. 11370 §1; May 19, 1975).
+
+##### 26.31.040 Sediment in Public Right-of-Way; Notice to Remove; Penalty.
+
+In addition to the penalty provided in Section 26.31.030 , any person responsible for sediment deposited upon any street, alley , sidewalk, public way, storm drainage system , or public ground within the corporate limits of the City and within three miles thereof, as a result of tracking, runoff or other erosion and sedimentation from a building or development site shall remove the same within a reasonable period of time as required by the Director of Transportation and Utilities or his or her authorized representative. Whenever the person responsible for sediment deposited upon any street, alley, sidewalk, public way, storm drainage system, or public ground within the City refuses or neglects to remove the same, the City may elect to remove the sediment and the expense of such removal shall be recoverable in an action at law. ( Ord. 20749 §23; February 25, 2019 Ord. 18947 §11; June 25, 2007: Ord. 18187 §4; June 2, 2003: Ord. 17617 §9; February 22, 2000).
