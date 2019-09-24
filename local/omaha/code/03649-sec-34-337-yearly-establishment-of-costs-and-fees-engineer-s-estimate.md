@@ -1,0 +1,7 @@
+# Sec. 34-337. Yearly establishment of costs and fees; engineer’s estimate.
+
+(a) The public works department shall, on an annual basis, analyze the costs to the city for employees of the public works department to remove the snow and ice accumulations or other obstructions that are prohibited by this division. The public works director shall, thereafter, establish the fees necessary to recover the costs of abatement for the removal of snow and ice accumulations and the removal of other obstructions by city personnel, and such fees shall be based upon the actual costs that the city will incur and shall be set forth on a cost per lineal foot plus snow depth basis.
+
+(b) If the department determines that the removal of snow, ice, and other accumulations shall be performed by non-city personnel through a contract for services, the department shall have made a detailed estimate of the costs of the contemplated work to be performed. Such estimate shall be itemized and totaled so that a comparison may be made between such estimate and the bids called for. Any contract for services for the work set forth in this article shall be awarded through the competitive public bidding procedures set forth in this Code. In the opening of bids for the performance of any such work the city clerk shall cause the amount of such estimate to be read, and such estimate shall also be submitted to the city council with any contract for services to be performed for any such work.
+
+(Ord. No. 41968, § 1, 9-24-19)
