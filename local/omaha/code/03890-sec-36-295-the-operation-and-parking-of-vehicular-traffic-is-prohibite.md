@@ -1,0 +1,5 @@
+# Sec. 36-295. The operation and parking of vehicular traffic is prohibited in business access and transit lanes.
+
+No person shall operate a vehicle, other than a passenger bus operated by the transit authority of Omaha, doing business as Metro Transit, in the business access and transit lane other than for purposes of taking a right turn onto another street, highway, alley, avenue or boulevard within the city or for purposes of entry into a business alongside such street, highway, alley, avenue or boulevard. The vehicle shall be permitted to enter the business access and transit lane no more than 250 feet before the authorized right turn. Any person in violation of this section shall be punished as prescribed in section 1-10 and shall pay a minimum fine of $250.00 for each such violation. Further, any individual who parks their vehicle in such business access and transit lane shall be subject to removal pursuant to the process established in sections 36-231 through 36-238.
+
+(Ord. No. 42359, § 2, 11-10-20)
