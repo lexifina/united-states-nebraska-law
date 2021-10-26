@@ -1,0 +1,3 @@
+# Sec. 43-286. Temporary license.
+
+In case of incapacity or separation from employment of the holder of a valid contractor's license, who is a sole proprietor, majority stockholder of a corporation, or an employee of a firm or corporation, the city may issue a temporary license for such holder's business for a period of not more than 12 months. Such license shall be issued only to a person who meets the qualifications stated in section 43-275, is an owner, or employee of the said business, and has not successfully passed the required examination. An extension of the said term of a temporary license may be authorized only by the building board of review, upon a showing of special hardship or difficulty. (Ord. No. 39090, § 1, 8-16-11; Ord. No. 42712, § 1, 10-26-21)
