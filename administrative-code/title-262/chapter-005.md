@@ -1,0 +1,19 @@
+# Title 262 - ADMINISTRATION OF NEBRASKA SOIL AND WATER CONSERVATION FUND, Chapter 5 - COST-SHARE RATES AND REIMBURSEMENT PROCEDURES
+
+TITLE 262 - ADMINISTRATION OF NEBRASKA SOIL AND WATER CONSERVATION FUND
+
+CHAPTER 5 - COST-SHARE RATES AND REIMBURSEMENT PROCEDURES
+
+001. COST-SHARE RATES . The District may establish any cost-share rates for Eligible Projects and Practices up to 75 percent of Average Unit Cost. However, except as provided in Chapter 2, Section 001, Subsection 001.03, no payment shall exceed 75 percent of the actual cost of the Project or Practice installed or applied. Participating Districts shall notify the Department by February 1 of each year of the cost-share rates to be utilized for reimbursement purposes during the next ensuing year. In the event that Average Unit Costs are not established in accordance with Chapter 5, Section 002, or that Average Unit Costs which are available are determined by the Commission to be unreliable because of the site-specific nature of the costs of a certain type of Project or Practice, the cost-share rate in effect will be applied to actual cost, and average cost will not be utilized and need not be calculated on individual applications.
+
+001.01 . At the time a District submits to the Department a list of practices as provided for under Chapter 4, Subsection 001.01, the District will identify the estimated unit cost of each proposed practice, including installation, in such District and the District’s proposed cost share amount for each unit to be installed.
+
+002. AVERAGE COSTS . Unless a District establishes and informs the Department of lower Average Unit Costs, the Average Unit Costs for a county shall be identical to any established and utilized by NRCS for the same type of Projects and Practices in that county. If Average Unit Costs are not established by NRCS, the Commission itself may establish Average Unit Costs for such Project or Practice in that county. Except for applications filed with the Commission in accordance with Chapter 2, Subsection 001.03, all applications will be based upon the then current Average Unit Costs. Once an application has been completed by a Landowner, the same Average Unit Costs in effect at the time the application was completed will be utilized for determining the cost-share payment to which each Landowner is entitled unless the District and the Landowner agree to use updated Average Unit Costs.
+
+003. ELIGIBLE COSTS . Except for costs incurred in employing the services of a technician as required by these rules or as otherwise may be limited by the Department, all necessary costs incurred by the Landowner in installing or applying an approved Project or Practice will be eligible for cost-sharing. Such costs include machine hire or the costs of the use of the Landowner’s own equipment, needed materials delivered to the site, and labor required to construct the project.
+
+004. DOCUMENTING COSTS . All authorized items of costs that the Landowner desires State Cost-Share Funds will be itemized on a statement submitted to the District by the Landowner in such form as required by the Department. Costs incurred by the Landowner in furnishing their own labor, material, or equipment for use on a Project or Practice should be listed in a certified statement itemizing such items and showing unit cost for each item and the total amount for which payment is claimed.
+
+005. CLAIM FOR PAYMENT . The Landowner will after the Project or Practice has been completed and certified by the responsible technician complete a claim for payment. A copy of the document(s) required by Chapter 5, Section 004, will be attached to such claim for payment prior to submission to the District. A claim for payment will not be accepted unless the Landowner has signed the portion of the claim form required by Chapter 4, Section 005.
+
+Enabling Legislation: Neb. Rev. Stat. §§ 2-1575 to 2-1585
