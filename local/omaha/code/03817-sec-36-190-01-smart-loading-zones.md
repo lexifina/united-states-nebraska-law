@@ -1,0 +1,7 @@
+# Sec. 36-190.01. Smart loading zones.
+
+The parking and mobility division is hereby authorized to identify the location and effective hours of smart loading zones by the placement of appropriate signs. Such zones shall be marked by appropriate signage which shall be installed and maintained by the parking and mobility division in any location designated as a smart loading zone. The signage identifying a smart loading zone shall advise the public of the presence of the sensor, camera, or software technology monitoring the smart loading zone.
+
+A smart loading zone is a designated space along the curb dedicated to loading and unloading passengers, food, or goods, and regulated, in part, by sensor, camera, and software technology. The maximum continuous legal time a vehicle may be parked in the same location within a smart loading zone shall not exceed one hour. Vehicle operators parked in any smart loading zone shall deposit payment in the manner prescribed on smart loading zone signage and in accordance with subsection 36-193(b).
+
+The parking and mobility division is authorized to promulgate regulations as are deemed necessary or appropriate for the proper administration and enforcement of this section. The parking and mobility division may exercise all powers authorized by the city in section 36-220 for purposes of enforcing compliance under this section. (Ord. No. 43058, § 2, 9-13-22)
