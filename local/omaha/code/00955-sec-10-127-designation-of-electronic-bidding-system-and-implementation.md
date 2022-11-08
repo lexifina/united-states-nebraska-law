@@ -1,0 +1,10 @@
+# Sec. 10-127. Designation of electronic bidding system and implementation.
+
+(a) Upon the procurement and designation of an electronic bidding system the purchasing agent shall send notification of such designation to the city clerk, who shall maintain the designation in the official records of the city. The notification of the purchasing agent shall include an effective date of when the electronic bidding system shall begin operation by the city.
+
+(b) The purchasing agent shall provide prospective bidders with the option to submit bids in paper or electronic format for a period of at least three months following the effective date of when the electronic bidding system begins operation. Upon the expiration of this initial three-month transition period the purchasing agent may require bids or proposed contracts to be submitted in an electronic format only.
+
+(c) The purchasing agent shall periodically review the functionality of the electronic bidding system and the procurement needs of the city to determine if the electronic bidding system is adequately serving the city’s needs. In the event that the purchasing agent procures and designates a new electronic bidding system to serve the city’s procurement and public bidding needs, the purchasing agent shall provide written notice to the city clerk no less than six months prior to the change in systems. In the event of such a change the purchasing agent shall take all necessary steps to assist the city in transitioning to the new system.
+
+(d) The city clerk and the purchasing agent shall maintain the ability to receive bids and proposed contracts in paper form in the event that the electronic bidding system designated by the purchasing agent malfunctions or is otherwise unusable by the city and prospective bidders. In the event of such a malfunction or inaccessibility, the purchasing agent shall notify the city clerk,
+and shall act as may be reasonably necessary to notify the public and prospective bidders of the availability of bid submission in paper format. (Ord. No. 43185, § 1, 11-8-22)
