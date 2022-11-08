@@ -1,0 +1,3 @@
+# Sec. 10-128. Tampering or inference with system unlawful.
+
+It shall be unlawful for any person to tamper or otherwise interfere with the electronic bidding system. Any such tampering or interference shall be punishable as provided in section 1-10 of this Code, in addition to any other penalty that may be provided by law. In the event that the purchasing agent receives evidence of tampering or interference with the system, the purchasing agent shall reject all bids impacted by the tampering or interference. The purchasing agent may thereafter readvertise for the bid or proposed contract when the security of the electronic bidding system has been restored, or may readvertise for bid submissions in paper format only. (Ord. No. 43185, § 1, 11-8-22)
