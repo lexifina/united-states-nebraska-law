@@ -1,0 +1,7 @@
+# Sec. 10-200.4. Bidding process: small businesses and/or emerging small businesses.
+
+(a) All bidders shall complete the requisite forms in the bid documents listing all authorized small or emerging small businesses subcontractors to be utilized on the project. Documentation must be submitted at the time the bid is opened. If a bidder or any of its designated subcontractors desires to be considered a small or an ESB, the requisite forms must be completed and approved by the human rights and relations department prior to the date of bid opening on the project for which they are submitting a bid.
+
+(b) If after the bid opening and during contract performance, the successful bidder/contractor determines that a small or an ESB identified in the bidder/contractor determines that a small or an ESB identified in the bid is unable to perform successfully or is not performing satisfactorily, and bidder/contractor shall make every reasonable effort to replace a small subcontractor or an ESB subcontractor with another small subcontractor or ESB subcontractor. Prior to substituting such replacement small subcontractor or ESB subcontractor, the apparent successful bidder/contractor must show good cause for the replacement. The human rights and relations director or his/her designee shall approve all substitutions in writing.
+
+(Ord. No. 38564, § 1, 11-3-09; Ord. No. 42811, § 3, 12-21-21; Ord. No. 43266, § 1, 1-24-23)
