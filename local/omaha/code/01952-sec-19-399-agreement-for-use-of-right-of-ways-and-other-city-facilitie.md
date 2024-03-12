@@ -1,0 +1,3 @@
+# Sec. 19-399. Agreement for use of right-of-ways and other city facilities; franchise fee.
+
+The grant of any franchise shall be contingent upon execution of an agreement, and strict compliance therewith, between the city and the grantee, and continued payment of a fee to the city for the use of the right-of-ways and other facilities of the city in the grantee’s operations. Such fee shall be in the amount established by the agreement; but said fee shall not be less than five percent of gross revenues unless proscribed by law, in which case the provisions of the agreement shall prevail. (Ord. No. 43741, § 1, 3-12-24)
