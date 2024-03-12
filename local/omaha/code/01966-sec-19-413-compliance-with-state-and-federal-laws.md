@@ -1,0 +1,4 @@
+# Sec. 19-413. Compliance with state and federal laws.
+
+Notwithstanding any other provisions of this article to the contrary, the shall at all times comply with all laws and regulations of the state and federal government or any administrative agencies thereof. However, if any such state or federal law or regulation shall require the grantee to perform any service, or shall permit the grantee to perform any service, or shall prohibit the grantee from performing any service, in
+conflict with the terms of its franchise or of any law or regulation of the city, as soon as possible following knowledge thereof, the grantee shall notify the city of the point of conflict believed to exist between such regulation or law and the laws or regulations of the city or this franchise. (Ord. No. 43741, § 1, 3-12-24)
