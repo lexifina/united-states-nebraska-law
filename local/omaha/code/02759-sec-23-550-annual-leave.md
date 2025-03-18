@@ -1,0 +1,14 @@
+# Sec. 23-550. Annual leave.
+
+(a) Each employee classified as fire management (class C), as provided in section 23-176, shall earn vacation leave at the following rates:
+PERSONNEL
+
+For employees assigned to a 40-hour week—3.69 hours per pay period for employees with less than five years of city service, 6.93 hours per pay period for employees with five or more years of city service; for employees assigned to a 56-hour week—5.54 hours per pay period for employees with less than five years of city service, 9.23 hours per pay period for employees with five or more years of city service. Continuous service within the meaning of this section shall be based on continuous length of service without a break or interruption; provided that any suspension for disciplinary purpose, absence on authorized leave with pay, absence on authorized leave without pay, or layoff for 30 calendar days or less shall not constitute a break or interruption of service.
+
+(b) Unused vacation leave for employees in the classified service in excess of 320 hours shall not be carried forward from one calendar year to the next however, for those fire management employees not working a 24-hour shift, regardless of the start of the payroll year, employees shall have until the end of the payroll period that includes December 31 of each year to attempt to use vacation leave in excess of 320 hours before such hours are lost. Unused vacation leave for fire management employees assigned to a 24-hour shift, in excess of 480 hours, shall not be carried over from one calendar year to the next however, for those fire management employees working a 24-hour shift, regardless of the start of the payroll year, employees shall have until the end of the payroll period that includes December 31 of each year to attempt to use vacation leave in excess of 480 hours before such hours are lost.
+
+(c) Vacations shall be granted at such time or times as shall be mutually agreeable to the employees and the department heads involved. No vacation leave shall be granted during the original probationary period of service but upon satisfactory completion of such period.
+
+(d) Vacation leave shall accrue to the employee for time served. Any employee who resigns or is separated from the city service, except in cases where the employee has been guilty of fraud or other activities resulting in monetary loss to the city, shall be entitled to cash compensation for unused vacation leave. Vacation leave shall not accrue during any period when an employee is absent from work without pay, the duration of which exceeds ten working days.
+
+(Code 1980, § 23-413B; Ord. No. 34711, § 1, 10-27-98; Ord. No. 35625, § 1, 6-19-01; Ord. No. 36033, § 6, 8-27-02; Ord. No. 37423, § 10, 7-11-06; Ord. No. 42077, § 9, 12-10-19; Ord. No. 44211, § 5, 3-18-25)
