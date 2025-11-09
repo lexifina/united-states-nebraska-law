@@ -1,0 +1,115 @@
+# Title 93 - NEBRASKA DEPARTMENT OF EDUCATION PERSONNEL RULES, Chapter 15 - MISCELLANEOUS
+
+TITLE 93 – NEBRASKA DEPARTMENT OF EDUCATION PERSONNEL RULES
+
+CHAPTER 15 – MISCELLANEOUS
+
+001 Working Schedule . A schedule of working hours, which reflect individual job requirements, will be determined by the appropriate Office Administrator and the immediate supervisor. All employees will use the electronic calendar provided by the Department that will be accessible with full details to the immediate supervisor, indirect supervisor of the employee, and to others as directed by anyone in the employee’s chain of command. All employees will establish their schedule of work hours approved by their supervisor and record that schedule of work hours in their electronic calendar. All employees are accountable for a forty (40) hour workweek unless employed less than full-time for which work hours for a workweek are equivalent to the percentage of their employment for each week. All employees will record in advance on their electronic calendar all meetings, travel, and leave time. Emergencies or unforeseen medical needs are exceptions to advance recording so long as an employee immediately provides a written explanation to their supervisor no later than when first returning to work and promptly records the leave on their electronic calendar.
+
+001.01 Change in Work Schedule . Supervisors will provide ten (10) workdays written notice to the affected employees prior to making changes in their permanent work schedules. The supervisor may temporarily change an employee’s work schedule for cause without the ten (10) workday notification.
+
+001.02 Lunch . Each day, employees will have an unpaid lunch break of at least thirty (30) minutes and no more than sixty (60) minutes unless they are scheduled to work six (6) hours or less that day. If an employee is working six (6) hours or less and would like to forgo the lunch break, the supervisor can approve the request. Scheduling the time of the lunch break is subject to the approval of the immediate supervisor. Schedule requests will not be unreasonably denied by the supervisor. Employees may not take a lunch break for a shorter period of time than one-half (1/2) hour. A lunch break may not be saved for use in shortening the workday.
+
+001.03 Breaks . A rest break of fifteen (15) minutes may be taken during each four (4) hours an employee is on the job. Break time may not be saved for use in shortening the workday or in extending the lunch break. Rest breaks are considered work time.
+
+001.04 Overtime . Nothing contained in this Chapter will be construed as limiting the Department’s right to require overtime work by employees, subject to the provisions of Chapter 8 of this Title.
+
+001.05 Job Sharing . Job sharing may be allowed by mutual agreement of the Deputy Commissioner, the appropriate Office Administrator, and the immediate supervisor. The Department will attempt to maintain job sharing arrangements in effect as of the effective date of this Chapter for as long as is practical and both involved employees remain employed in their current positions.
+
+002 Drug-Free Workplace . The unlawful manufacture, distribution, possession, or use of any illicit drugs or of alcohol is prohibited in the workplace. Employees who violate the standards of conduct are subject to referral for prosecution.
+
+002.01 Employees, who are convicted of a criminal-drug-statute violation occurring in the workplace, will be subject to disciplinary action up to and including termination; or will be required to satisfactorily participate in an approved drug/alcohol abuse or drug/alcohol rehabilitation program approved for such purposes by a federal, state, or local health law enforcement or other appropriate agency.
+
+002.02 Temporary employees or contractors who are convicted of a criminal-drug-statute violation occurring in the workplace will be subject to termination of employment/contract; or will be required to participate satisfactorily in an approved drug/alcohol abuse or drug/alcohol rehabilitation program.
+
+002.03 Conviction for any criminal-drug-statute violation occurring in the workplace must be reported by the employee or contractor to the Human Resources Office no later than five (5) calendar days after the conviction.
+
+003 Discrimination . Unlawful workplace discrimination (harassment), based in whole or in part on sex, race, color, religion, marital status, national origin, age, disability, protected activity (such as an employee’s opposition to discrimination or participation in complaint proceedings), or genetic information (as prohibited by the federal Genetic Information Non-discrimination Act [GINA] and Neb. Rev. Stat. § 48-236); constitutes unlawful workplace discrimination (harassment). Employees who commit unlawful workplace discrimination (harassment) while performing duties for the Department may be subject to disciplinary action, up to and including dismissal from employment. Employees who make complaints or assist in investigations of unlawful workplace discrimination (harassment) will be protected against retaliation. Reports of alleged unlawful discrimination will be made to a staff member of the Human Resources Office, or any NDE Office Administrator. Employees covered by the Agreement may utilize grievance procedures contained in the Agreement, and employees not covered by the Agreement may utilize the grievance procedures contained in Chapter 14 of this Title.
+
+003.01 Sexual Harassment . Unwelcome sexual advances, requests for sexual favors, and other verbal or physical conduct of a sexual nature constitute sexual harassment when:
+
+003.01A Submission to such conduct is made either explicitly or implicitly a term or condition of an individual’s employment;
+
+003.01B Submission to or rejection of such conduct by an individual is used as the basis for employment decisions affecting such individual; or
+
+003.01C Such conduct has the purpose or effect of unreasonably interfering with an individual’s work performance or creating an intimidating, hostile, or offensive working environment.
+
+003.01D Sexual harassment does not include personal compliments welcomed by the recipient or social interaction, or relationships freely entered into by employees or prospective employees.
+
+003.01E Behavior Constituting Sexual Harassment . In determining whether alleged conduct constitutes sexual harassment, the Department will look at the record as a whole and at the totality of the circumstances, such as the nature of the sexual behavior and the context in which the behavior occurred. The determination of the legality of a particular action will be made from the facts on a case-by-case basis. Sexual harassment will not be permitted during the workday, nor will acts of sexual harassment be condoned outside the work environment if such are construed to encroach on the normal working relationship.
+
+004 Political Activities . Unless specifically restricted by federal or state law, employees may participate in political activities except during office hours or when otherwise engaged in the performance of their official duties. Employees may not, however, participate in political activity using their status as a state employee to influence others.
+
+005 Nepotism and Supervision of Family Members . Employees will not engage in nepotism. Nepotism means the act of hiring, promoting, or advancing a family member in state government or recommending the hiring, promotion, or advancement of a family member in state government. This includes within the Department and with other State Agencies. “Family Member” means an individual who is the spouse, child, parent, brother, sister, grandchild, or grandparent, by blood, marriage, or adoption, of an official or employee of the Department. Employees will not be assigned to positions in which they directly supervise, evaluate, or review the appraisal of a family member or to positions in which they are directly supervised, evaluated, or reviewed by a family member.
+
+006 Employee Education Opportunitie s
+
+006.01 Postsecondary Coursework During Work Time . Employees may request approval to use work time to take up to seven (7) credit hours each calendar year from postsecondary institutions that award credit on the semester schedule or up to nine (9) credit hours each calendar year from postsecondary institutions that award credit on the quarter schedule. However, no more than four (4) credit hours may be taken in any one (1) semester, or no more than four and one-half (4.5) credit hours in any one (1) quarter, during work time without loss of pay. All summer sessions combined will be considered equivalent to one (1) semester period. If a class crosses calendar years, eligibility to take a course will be determined based on the start date of the class. Approval under this section is intended to allow employees to use work time to attend courses that have a regular meeting schedule as opposed to self-paced, online courses or credits for activities such as thesis or doctoral work. Depending on the distance and location, travel time may also be considered regular work time. Prior approval of course work and/or related travel time during work hours must be obtained from the immediate supervisor, Office Administrator, and the Deputy Commissioner. Management may limit the amount of work release time granted. Requests and subsequent documentation must be submitted on a form provided by the Department. Requests will be directed through the employee’s immediate supervisor to the Human Resources Office. Any additional credit hours may be scheduled outside the normal workday. Approval under this Section will not be unreasonably denied; however, approval is discretionary and may be made on bases such as, but not limited to, fiscal considerations, workload, and documented evidence of employee performance concerns in the prior two-year period. For purposes of this Chapter, the term “postsecondary institution” means an institution of higher learning accredited by an accrediting body that is recognized by the United States Secretary of Education and is authorized to grant associate, baccalaureate, or postbaccalaureate degrees.
+
+006.02 Reimbursement for Postsecondary Coursework Expenses . As an alternative to the above, employees may be eligible to receive not more than seven (7) credit hours each calendar year of tuition reimbursement for courses from postsecondary institutions that award credit on the semester schedule or not more than nine (9) credit hours each calendar year of tuition reimbursement for courses from postsecondary institutions that award credit on the quarter schedule for job-related courses. If a class crosses calendar years, eligibility to take a course will be determined based on the start date of the class. Job relatedness will be determined by the Deputy Commissioner, whose decision will be final. Reimbursement may be for any portion of the tuition cost, required course fees, and books, with the employee being notified of the amount of reimbursement prior to the beginning of the course.
+
+Reimbursement for course-related expenses will be prorated based on the number of credit hours reimbursed. Approval for reimbursement will not be unreasonably denied; however, approval is discretionary and may be made on bases such as, but not limited to, fiscal considerations, workload, and documented evidence of employee performance concerns in the prior two-year period. Eligibility for reimbursement requires:
+
+006.02A A course grade of “C” or better for undergraduate courses,
+
+006.02B A “pass” for pass/fail courses, or
+
+006.02C A course grade of “B” or better for graduate courses; and
+
+006.02D Proof of payment or a deferred payment agreement with the postsecondary institution and/or federal student aid loan servicing entity.
+
+006.02E Requests for reimbursement and substantiating documentation must be made in writing prior to the beginning of the course on a form provided by the Department. Requests will be directed through the employee’s immediate supervisor to the Human Resources Office. Employees who receive tuition reimbursement will be required to reimburse the Department if they voluntarily leave their employment with the Department within one (1) year of the course completion date. The Department requires written documentation to verify enrollment including course dates and times, course completion and the grade earned.
+
+006.03 Employees Directed to take Postsecondary Coursework . If an employee is directed by the Department to take a job-related course at a postsecondary institution, the Department will pay for all costs of said course including tuition, books, other required instructional materials, mandatory fees, and associated travel costs. Job relatedness will be determined by the Deputy Commissioner whose decision will be final. The employee so directed will be considered to be working for the Department during classroom time, and any travel incurred to attend such courses will be treated as travel for the Department. The Department will require written documentation to verify the employee’s enrollment, course completion, and the grade earned.
+
+006.03A Employees may use Department computers, Internet access, printers, and office supplies for online courses and related homework if the employee has been directed to take a job-related course for professional development per Section 006.02 of this Chapter, or if an employee elects and receives supervisory approval to take an online course available through the State’s Employee Development Center – Learning. If employees voluntarily take an online postsecondary or other educational or vocational course, the Department’s computers, Internet access, printers, and office supplies may not be used.
+
+006.04 Online Coursework . Online postsecondary coursework may be taken, and reimbursement for any portion of the tuition cost, required course fees, and books may be allowed, if the course is job-related and prior approval to take the course is granted by the immediate supervisor, Office Administrator, and the Deputy Commissioner. Online courses may not be taken on work time unless dedicated online sessions with the instructor, or related to the class, are required as specified by a course catalog and only occur during the employee’s regular work time. Employees may use Department computers, Internet access, printers, and office supplies for online courses and related homework if the employee has been directed to take a job-related course for professional development per Section 006.03 of this Chapter, or if an employee elects and receives supervisory approval to take an online course available through the State’s learning management system. If employees voluntarily take an online postsecondary or other educational or vocational course, the Department’s computers, Internet access, printers, and office supplies may not be used.
+
+006.05 Conference or Meeting Participation . In addition to the assigned activities of each employee, the appropriate Office Administrator will maintain and carry out a policy of approving a reasonable request of each employee to participate in meetings, conferences, or in-service activities related to the employee’s job. Determination of reasonable requests and job relatedness will rest with the appropriate Office Administrator. Upon approval of such a request, the employee may attend such meeting, conference, or in-service activity without loss of pay and at the expense of the Department. Additionally, an employee may be permitted to participate in at least one (1) meeting, conference, or in-service activity per year relating to the employee’s job consisting of a total of not more than five (5) workdays at the expense of said employee without loss of pay.
+
+006.06 All decisions made by management pursuant to the application of this Chapter are final.
+
+007 Solicitation Policy . Soliciting employees during work hours is not authorized.
+
+007.01 Vendors offering non-work-related products for sale to employees are not authorized to contact employees during the employee’s duty hours or to sell, promote, or distribute information on state property.
+
+007.02 Employees who sell products for a secondary income may only contact other employees during non-duty hours.
+
+007.03 Employees located at all other work sites may, upon the approval of the local administrator, post information on products for sale, and non-duty contact times in locations provided for that purpose.
+
+008 Workers’ Compensation . All injuries, no matter how slight, occurring in the course of employment, are to be reported immediately to the supervisor and the Human Resources Office. An Employee Report of Alleged Occupational Injury Form (available from the Human Resources Office) must be completed and forwarded to the Human Resources Office by the employee as soon as possible. In the event the employee is incapable of completing and signing the report, the employee’s immediate supervisor will complete the report to the best of his/her knowledge. The Employee Report of Alleged Occupational Injury will be completed and signed by the employee at the earliest possible date.
+
+009 Usage of State Telephone/Telecommunications Resources . Employees should exercise professional judgment in their use of business phones.
+
+010 Nonexempt Employee Travel Time . Required travel time for nonexempt employees will be considered work time per the requirements as set forth in the federal Fair Labor Standards Act (29 CFR Part 785).
+
+010.01 Under this federal regulation, the Department does not consider time spent in overnight travel away from home outside of regular working hours as a passenger on an airplane, train, boat, bus, or automobile to be “work time.”
+
+011 Personal Vehicles . When reasonably requested by the Department, or when requested by the employee and approved by the Department, employees may use their own automobile for work-related travel at a rate of reimbursement per the Department’s policies regarding employee expense reimbursement.
+
+012 Lodging and Meal Reimbursement . The Department will reimburse lodging and meal expenses per the Department’s policies regarding employee expense reimbursement.
+
+013 Lodging Arrangements . Single occupancy lodging will be made available to any employee traveling on Department business unless the employee: waives the option, prefers multiple accommodation lodging, or lodging availability in the town precludes single occupancy.
+
+014 Transportation . Employees including full-time, part-time, contract, temporary, and fixed-term, as defined in Chapter 4 of this Title, may be authorized to use a State vehicle on official State business. State vehicles are not to be used for personal use.
+
+014.01 Valid Driver’s License Requirement . All persons who operate State or personal vehicles while on Department business are required to have a valid driver’s license and to successfully complete a defensive driving course as offered by the State. Should persons who drive on Department business have their driver’s license revoked or suspended for any reason, the employee must report such revocation or suspension to their immediate supervisor.
+
+014.02 Supervisor Responsibility . It will be the responsibility of the Office Administrator to ascertain that each person who drives on Department business possess a current valid driver’s license and has satisfactorily completed a Defensive Driving Course, as prescribed. This responsibility may be delegated to the section head or person in a division who has the responsibility to authorize/permit use of a vehicle on Department business.
+
+015 Employment Outside of Working Hours . Employees may engage in employment outside of working hours in a private business interest. Such employment outside of Department work or in a private business interest will not interfere with the efficient performance of duties or conflict with the interests of the Department of Education or with State statutes. The Department may require disclosure of outside employment.
+
+016 Moving Expense Reimbursement . Employees who are involuntarily relocated to another geographical location for the benefit of the Department, and newly hired employees, excluding temporary employees, may be reimbursed for certain ordinary, necessary, and reasonable moving expenses subject to the requirements of the Department of Administrative Services Accounting Manual and the prior written approval of the Commissioner. Reimbursement must be submitted to the Department’s Accounting Section within sixty (60) calendar days of the final day on which the expenses were incurred in accordance with Neb. Rev. Stat. § 81-1174 and Department procedures.
+
+017 Severability . If any section or portion of the Chapters in this Title, or the applicability thereof, to any person or circumstance is held to be invalid by a court, the remainder of these Chapters will not be affected thereby.
+
+018 Recognition Programs . The Commissioner may implement an Employee Recognition Program, which may include items such as Employee-of-the-Year/Manager-of-the-Year meals; framed certificates; clocks; bookends; platters; desk accessories; pens; food and refreshments; trophies; shirts; plaques, pins, and/or monetary recognition.
+
+019 Business Attire . All employees are expected to dress in attire that is appropriate for conducting his or her work responsibilities. Office Administrators and supervisors may identify specific attire requirements depending on the nature of the employee’s work.
+
+020 Retiree Health Insurance . In addition to the provisions outlined in Neb. Rev. Stat. §§ 84-1601 through 84-1615, employees who are eligible for retirement and do retire, will be afforded the opportunity to continue health insurance coverage in the group plan until they become Medicare eligible. The employee will be responsible for the entire cost of the premium for the plan chosen, which includes the normal employee contribution and the normal State contribution.
+
+021 Insurance Coverage Consistency with Master Contract . The Department agrees to provide employees with the same health, dental and vision insurance plans at the same cost sharing ratio as the Department will provide to its employees who are subject to the Agreement. In the event such insurance programs grant to the employee various options, the Department’s obligation will apply only to the mandatory portion to be paid by the Department under the program. The Department further agrees to provide all employees all other insurance plans that are made available in the Master Contract at the same cost.
+
+022 Reporting of Waste, Fraud, or Violations of Law . Employees who are aware of fraud, fiscal waste, or violations of law will report such information to the Commissioner, any Deputy Commissioner, or staff in the Human Resources Office. Employees may also give such information to the Office of Auditor of Public Accounts.
