@@ -1,0 +1,9 @@
+# Section 8.03. Recall of Elected Officials.
+
+Any Councilmember may be removed at any time from office in the manner provided by state law. The Mayor may be removed by vote of the electors at any regular election or special election called for the purpose. A petition signed by electors shall be filed in the same manner as for removal of Councilmembers except that such petition shall not name a candidate for election to succeed the Mayor and need only be signed by electors equal in number to 20 per cent of the number of ballots cast for the office of Mayor in the election in which the Mayor was elected. The City Council shall fix a date of election not less than thirty days and not more than sixty days from the date of the county clerk’s or election commissioner’s certificate to the council showing the petition sufficient. If the office is vacated before the election, there shall be no election, and the vacancy shall be filled as provided in section 3.06. The ballot shall be in the following form:
+
+> "Shall ___(name)___ be removed from the office of ___(title)___ Yes ___________ No"
+
+If a majority of those voting shall vote "Yes," then a vacancy shall exist immediately upon certification of the result by the officer in charge of election, the vacancy shall be filled as provided in section 3.06. A Mayor who has been recalled shall be ineligible to serve in any city office or employment during the remainder of the term for which such Mayor was elected; No Mayor shall be removed by recall within six months after taking office nor during the last six months of such Mayor’s term. If a Mayor is retained in office as the result of a recall election, such Mayor shall not be removed by recall within six months after certification of the result by the officer in charge of elections. Recall shall not be exclusive of any other method of removal provided by law.
+
+(Adopted by special election 5-15-84)
