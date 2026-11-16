@@ -1,0 +1,5 @@
+# Sec. 7-1. Additions to existing cemeteries.
+
+It shall be unlawful for any person to establish or lay out, provide or prepare within the city a cemetery for the burial of the dead, additional to such as are in existence therein, or to enlarge, add to or increase the limits or boundaries of any cemetery, space, or ground or burial place for the dead now laid out, prepared or set aside and intended for such purposes, and no sale of lots shall be made where their records show previous interments have been made and not removed. Nothing in this section shall prohibit any cemetery or cemetery association heretofore established from adding any additional ground to such cemetery for burial purposes, where such additional ground is located more than 600 yards distance from all buildings, exclusive of buildings used in connection with such cemetery. Further, nothing in this section shall prohibit any cemetery from adding any additional grounds for park, boulevard or ornamental purposes.
+
+(Code 1980, § 7-1)
