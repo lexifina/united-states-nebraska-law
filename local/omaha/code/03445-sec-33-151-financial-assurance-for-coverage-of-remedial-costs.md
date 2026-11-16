@@ -1,0 +1,3 @@
+# Sec. 33-151. Financial assurance for coverage of remedial costs.
+
+No permit required by this article shall be issued until the applicant provides to the city, or to an independent escrow account, U.S. government securities, cash, a corporate surety bond of a company approved by the city, or a letter of credit from a Nebraska bank or similar institution. Financial assurance shall be maintained in full force throughout the operating life of the permit in the amount determined by the director to cover projected remedial cost by the city as provided for in section 33-137, but not less than $500,000.00 minimum. (Code 1980, $ \S 33-151 $)
