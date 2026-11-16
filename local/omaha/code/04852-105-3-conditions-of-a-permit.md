@@ -1,0 +1,3 @@
+# 105.3 Conditions of a permit.
+
+A permit shall constitute permission to maintain, store or handle materials; or to conduct processes which produce conditions hazardous to life or property; or to install equipment utilized in connection with such activities; or to install or modify any fire protection system or equipment or any other construction, equipment installation or modification in accordance with the provisions of this code where a permit is required by section 105.6 or 105.7. Such permission shall not be construed as authority to violate, cancel or set aside any of the provisions of this code or other applicable regulations or laws of the jurisdiction.
