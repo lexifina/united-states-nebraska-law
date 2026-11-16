@@ -1,0 +1,3 @@
+# Section 8.09. Records and Meetings Open to Public.
+
+All records and accounts of every department, agency, board, commission, or authority of the city shall be open to inspection by any citizen at all reasonable times, except for records and documents the disclosure of which would tend to defeat the lawful purposes which they are intended to accomplish. All meetings of boards, commissions, and authorities established by this charter or created in the future pursuant to this charter shall hold their meetings in the City Hall or another public place, and no such body shall take any official action except at a meeting open to the public.
