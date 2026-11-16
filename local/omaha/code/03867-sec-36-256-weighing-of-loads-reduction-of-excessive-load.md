@@ -1,0 +1,3 @@
+# Sec. 36-256. Weighing of loads; reduction of excessive load.
+
+Upon the request of the chief of police, or any police officer, the operator of any motor vehicle shall permit such vehicle with its load, if any, to be weighed and shall forthwith convey such vehicle and load, if any, to the nearest city scale or public scale to be designated by the chief of police or police officer, for the purpose of establishing the weight and load of such vehicle. If the weight thus established is in excess of the maximum weights herein limited, such excess shall be unloaded before such vehicle shall proceed. (Code 1980, § 36-256)
