@@ -1,0 +1,5 @@
+# Sec. 44-34. Right of entry.
+
+Whenever necessary to make an inspection to enforce any of the provisions of this Code, or whenever the electrical official or his/her authorized representative has reasonable cause to believe that there exists in any building or premises any condition or Code violation which makes such building or premises unsafe, dangerous or hazardous, the electrical official or his/her authorized representative may enter such building or premises at all reasonable times to inspect the same or to perform any duty imposed upon the electrical official by this Code, provided that, if such building or premises be occupied, he/she shall first present proper credentials and request entry; reasonable effort shall be made to locate the owner or other persons having charge or control of the building or premises and request entry. If such entry is refused, the electrical official or his/her authorized representative shall have recourse to every remedy provided by law to secure entry.
+
+(Code 1980, § 44-34)
