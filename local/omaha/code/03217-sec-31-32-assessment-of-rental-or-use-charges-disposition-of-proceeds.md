@@ -1,0 +1,7 @@
+# Sec. 31-32. Assessment of rental or use charges; disposition of proceeds.
+
+The mayor and city council, in addition to other sources of revenue available to the city, may by ordinance set up appropriate rental or use charges to be collected from users of any of its system of sanitary sewerage and provide methods of collection thereof; provided that users shall include in part any users outside of such city where the sewer is directly or indirectly connected to the sewerage system of such city and users within any sanitary and improvement district now existing or hereafter organized under the laws of this state when the sewerage system, or any part thereof, of the sanitary and improvement district directly or indirectly connects to any part of the sewerage system of the city. The charges shall be charged to each property served by its sewerage system, shall be a lien upon the property served, and may be collected either from the owner or the person using the service. All money raised from the charges shall be used for maintenance or operation of the existing system, for payment of principal and interest on bonds issued, as is provided for in section 31-28, or to create a reserve fund for the payment of future maintenance, operation, or construction of a new sewer system for or additions to the sewerage system of the city. Any funds raised from this charge shall be placed in a separate fund and not be used for any other purpose or diverted to any other fund.
+
+(Code 1980, § 31-32)
+
+*State law reference—Similar provisions, R.R.S. 1943, § 14-365.10.*
