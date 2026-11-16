@@ -1,0 +1,4 @@
+# Sec. 8-1. Purpose of chapter.
+
+It is declared to be the policy of the city and the purpose of this chapter that all civil defense functions of the city be coordinated, to the maximum extent, with comparable functions of the state, the federal government, the county, and all other subdivisions of the state government, and other states and governmental subdivisions thereof, particularly the City of Council Bluffs and the State of Iowa, and private agencies of every type, to the end that the most effective use of the city’s manpower and facilities of all kinds may be made in the event of a disaster involving either the city or any community within a distance in which it would be practicable to render assistance and which is of such extent that the ordinary facilities of the community are inadequate to cope with it.
+(Code 1980, § 8-1)
