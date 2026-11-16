@@ -1,0 +1,4 @@
+# Sec. 13-140. Refusal to comply with request of director.
+
+If a respondent refuses the director’s request made pursuant to section 13-122(b) or section 13-139, the director may cause to be held a hearing before the hearing board for the purpose of determining the relevance of the request to the investigation of the charge. Notice of said hearing shall be served on the respondent by mail at least five days prior to the hearing, and the respondent shall have the right to appear in person or by attorney and be heard regarding the relevance of the director’s request. If the hearing board determines the request to be relevant to the investigation of the charge, the hearing board shall issue an order requiring the respondent to comply with the request made by the director.
+(Code 1980, § 13-140)
