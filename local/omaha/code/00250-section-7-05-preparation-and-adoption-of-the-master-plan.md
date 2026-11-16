@@ -1,0 +1,3 @@
+# Section 7.05. Preparation and Adoption of the Master Plan.
+
+The Planning Director shall be responsible for preparing the master plan and amendments and extensions thereof and for submitting with recommendations such plans and modifications to the Planning Board for their consideration and adoption. Before adopting the plan or any part or modification, the Planning Board shall hold at least one public hearing on the proposed action. After adoption of the plan or any part or modification by the Planning Board, all adopted items shall be submitted through the Mayor to the Council for its consideration and legislative action.
