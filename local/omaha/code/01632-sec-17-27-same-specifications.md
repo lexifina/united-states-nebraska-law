@@ -1,0 +1,3 @@
+# Sec. 17-27. Same—Specifications.
+
+There is hereby adopted by the city the American National Standard, Specification for Sound Level Meters, same being designated as ANSI S1.4-1971 (R1976), published by the American National Standards Institute, Inc., 1430 Broadway, New York, New York, 10018, of which not less than three copies are on file in the office of the city clerk, and the same is hereby adopted and incorporated as fully as if set out in length herein, and the provisions thereof shall be controlling and shall be the specification for sound level meters within the jurisdictional area outside the city limits. (Code 1980, § 17-27)
