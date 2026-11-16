@@ -1,0 +1,3 @@
+# Section 9.12. Effective Dates of this Charter.
+
+The change in the form of government contemplated by this charter shall occur at 7:30 P.M. on May 27, 1957 when the first officials elected pursuant to this charter shall take office. The provisions of this charter relating to nominations, elections, qualifications of candidates for the posts of Mayor and Councilmember, and expenditures during the 1957 fiscal year shall become effective on January 1, 1957; the provisions of 8.20(1) shall become effective on December 1, 1956; and all other provisions of the charter shall become effective at 7:30 P.M. on May 27, 1957.
