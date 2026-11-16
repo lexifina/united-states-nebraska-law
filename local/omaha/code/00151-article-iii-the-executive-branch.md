@@ -1,0 +1,5 @@
+# Article III The Executive Branch
+
+The executive and administrative powers of the city are vested in the Mayor who is popularly elected for four years on a non-partisan basis. The charter provides a minimum salary of $17,500, and the Mayor’s salary may not be changed by the Council during that term. Should the office of the Mayor become vacant, the Council may select a person to complete the term.
+
+The executive organization operating under the Mayor consists of seven departments (Finance; Law; Parks, Recreation, and Public Property; Personnel; Planning; Public Safety; Public Works). The head of the Law Department is selected through and is under civil service. The heads (directors) of the other six departments are appointed by the Mayor, except that the Personnel Director is chosen from three to five persons recommended by the Personnel Board. However, the Mayor may dismiss any of these six. Directors of all departments are required to be persons of experience and professional stature in their respective fields. A Taxpayer Complaint Office is set up in the Mayor’s office, and an Urban Renewal Administrator is provided.
