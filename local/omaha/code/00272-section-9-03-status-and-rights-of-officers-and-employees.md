@@ -1,0 +1,3 @@
+# Section 9.03. Status and Rights of Officers and Employees.
+
+All persons holding offices or positions in the classified service of the city when this charter takes effect who have completed their period of probationary service shall be continued in their respective classifications without examination or working tests until and unless lawfully reclassified or separated therefrom. Persons having served for less than their probationary period shall be regarded as holding their positions under provisional appointments. No provision of this charter shall affect or impair employee vacation or sick leave accrued or the validity of eligible lists created under charter provisions, ordinances, and rules in force at the time this charter takes effect.
