@@ -1,0 +1,3 @@
+# 104.9 Alternative materials and methods.
+
+The provisions of this code are not intended to prevent the installation of any material or to prohibit any method of construction not specifically prescribed by this code, provided that any such alternative has been approved. The fire code official is authorized to approve an alternative material or method of construction where the fire code official finds that the proposed design is satisfactory and complies with the intent of the provisions of this code, and that the material, method or work offered is, for the purpose intended, at least the equivalent of that prescribed in this code in quality, strength, effectiveness, fire resistance, durability and safety.
