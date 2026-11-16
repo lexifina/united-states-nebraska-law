@@ -1,0 +1,4 @@
+# Sec. 8-4. Disclaimer of liability; indemnification of members of office of civil defense.
+
+The city shall incur no liability to any volunteers recruited by the city office of civil defense or whose own organization is directed or coordinated by the city office of civil defense. In the event of litigation arising out of torts alleged to have been committed by members of the office of civil defense within the scope of their work for the office of civil defense, the city, even though itself held free of liability by reason of the governmental exemption, shall save the member harmless against any money judgment, provided that this shall not relieve any insurance carrier of liability and provided that the proof is sufficient that the tort occurred within the exclusive scope of their work for the office of civil defense and was not committed with wilfulness or in a state of intoxication.
+(Code 1980, § 8-4)
