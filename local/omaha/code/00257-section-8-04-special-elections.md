@@ -1,0 +1,3 @@
+# Section 8.04. Special Elections.
+
+The Council may by ordinance call special elections and may submit at such elections any questions or propositions not required to be submitted at a general election. Unless otherwise specifically directed, it shall be sufficient to give, in the manner required by law, thirty days’ notice of the time and place of holding such special election. Unless otherwise especially provided, a majority vote of the electors voting on any proposition shall be sufficient to approve or carry the same. The authority or officer authorized to canvass the vote at the general city election shall also canvass the vote and certify and declare the result thereof at any special elections.
