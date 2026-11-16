@@ -1,0 +1,4 @@
+# Sec. 28-114. Reservations for utilities.
+
+The city may at any time go upon, over, or under the tracks or any part thereof in the execution or performance of any of its public works, or to carry thereunder or thereover any of their water or sewer pipes, or drains, without let or hinderance from the company; such rights are likewise reserved in favor of any public service corporation. All rights of the city to use any street, part of street, alley, or any public place shall always be and remain superior to such company’s right; and, when the city may so decide, it may require any company to remove all its tracks and trackage facilities from any such street, and require of such company the restoration thereof at its expense to the conditions existing at the time of the beginning of its occupancy.
+(Code 1980, § 29-66)
