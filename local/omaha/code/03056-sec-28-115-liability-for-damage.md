@@ -1,0 +1,4 @@
+# Sec. 28-115. Liability for damage.
+
+Any railroad company so occupying any street or part of street, alley, thoroughfare or public place of the city shall be primarily liable and shall save the city harmless and free from any and all damages, damage claims, costs and expenses in connection with such occupancy and maintenance, and from any and all court suits and court proceedings, judgments and executions in any way arising out of or connected with the construction or maintenance, or out of the tracks, or of running engines, cars and trains thereover, or in allowing cars to stand thereupon. Any construction by any railroad of any track or part of a track and any operation thereof, whether under permission or otherwise, shall be deemed to be under and subject to all of the provisions of this article.
+(Code 1980, § 29-67)
