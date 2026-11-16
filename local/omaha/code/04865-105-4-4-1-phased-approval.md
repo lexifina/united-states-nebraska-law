@@ -1,0 +1,3 @@
+# 105.4.4.1 Phased approval.
+
+The fire code official is authorized to issue a permit for the construction of part of a structure, system or operation before the construction documents for the whole structure, system or operation have been submitted, provided that adequate information and detailed statements have been filed complying with pertinent requirements of this code. The holder of such permit for parts of a structure, system or operation shall proceed at the holder’s own risk with the building operation and without assurance that a permit for the entire structure, system or operation will be granted.
