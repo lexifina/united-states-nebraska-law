@@ -1,0 +1,3 @@
+# Sec. 24-81. Same—Considerations for issuance.
+
+The commission, in considering the appropriateness of any work, shall consider, among other things, the purposes of this article, the historical and architectural value and significance of the landmark or landmark heritage district, the texture, material and color of the building or structure in question or its appurtenant fixtures, including signs, and the relationship of such features to similar features of other buildings within a landmark heritage district, and the position of such building or structure in relation to the street or public way and to other buildings and structures. (Code 1980, § 24-81)
