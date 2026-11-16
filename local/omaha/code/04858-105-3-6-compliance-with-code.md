@@ -1,0 +1,3 @@
+# 105.3.6 Compliance with code.
+
+The issuance or granting of a permit shall not be construed to be a permit for, or an approval of, any violation of any of the provisions of this code or of any other ordinance of the jurisdiction. Permits presuming to give authority to violate or cancel the provisions of this code or other ordinances of the jurisdiction shall not be valid. The issuance of a permit based on construction documents and other data shall not prevent the fire code official from requiring the correction of errors in the construction documents and other data. Any addition to or alteration of approved construction documents shall be approved in advance by the fire code official, as evidenced by the issuance of a new or amended permit.
