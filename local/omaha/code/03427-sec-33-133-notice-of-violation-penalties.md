@@ -1,0 +1,5 @@
+# Sec. 33-133. Notice of violation; penalties.
+
+The director shall notify immediately, in writing, any holder of an operating permit issued under the provisions of this article of any violation of the provisions of this article or of any other applicable provisions of this Code or city ordinance, rule or regulation. Any person convicted of the first violation within any of five-year period shall be subject to a fine of no less than $100.00 and no more than $500.00. Persons convicted of a second violation within any five-year period shall be subject to a fine of no less than $200.00 and no more than $500.00. Persons convicted of a third violation and all subsequent convictions within any five-year period shall be subject to a fine of no less than $400.00 and no more than $500.00. All violations of this article shall also be subject to the imprisonment provisions of chapter 1 of this Code. The city may pursue any civil remedy in addition to the penalties identified in this section.
+
+(Code 1980, § 33-133)
