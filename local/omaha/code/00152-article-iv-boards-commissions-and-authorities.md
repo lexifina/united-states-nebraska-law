@@ -1,0 +1,3 @@
+# Article IV Boards, Commissions, and Authorities
+
+Except where a higher law or authority provides to the contrary, all governmental functions are brought into the regular framework of the government, and administrative boards and commissions are abolished. The Omaha Improvement Commission is continued until two authorized bond issues under its control have been issued. The Park Board is retained in an advisory capacity. A Human Relations Board is created to render advice and conduct educational programs, and three boards are retained as provided by state law: Dock Board, Library Board, Housing Authority. The Council may create additional advisory boards, but no such body may be given administrative power without a favorable vote of the people.
