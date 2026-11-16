@@ -1,0 +1,3 @@
+# Sec. 24-78. Same—Temporary certificates.
+
+The director, or one acting in his absence, may issue a temporary certificate of approval upon a showing of extreme hardship on the applicant or for the public safety in cases where there is a delay during the interim between hearings by the commission, provided that such temporary certificate of approval shall be ratified or revoked, in whole or in part, by the commission at its next meeting. The director, or one acting in his absence, may, upon application of the owner seeking the permit, issue a certificate of approval if the director deems the application not to be for work as defined in this division. (Code 1980, § 24-78)
