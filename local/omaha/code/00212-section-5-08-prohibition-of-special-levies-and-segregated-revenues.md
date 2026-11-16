@@ -1,0 +1,3 @@
+# Section 5.08. Prohibition of Special Levies and Segregated Revenues.
+
+The Council shall not at any time establish a special levy or segregate the proceeds of any revenue source for any purpose, program, or project, except that revenue sources may be segregated and pledged in conjunction with the issuance and retirement of revenue bonds and revenue from the sewer use fee may be segregated for sewerage system and sewage disposal plant purposes. The funds and fund structure of the city, as established in section 5.03, shall constitute authorized segregations of city revenues, but it is the intent of this section that no new special revenue funds shall be established, except where necessary to allow the city to accept federal, state, and other grants-in-aid.
