@@ -20,7 +20,7 @@ The Constitution of Nebraska and chapters of the Nebraska Revised Statutes as a 
 | `chapter-0028/` | Nebraska Revised Statutes, Chapter 28: Crimes and punishments (780 sections; missing 28-433, 28-434, 28-435, 28-435.01, 28-449, 28-450, 28-627.04, 28-907.01, 28-1903) | 1 | Oldest version available: the Legislature's online text, each section from its newest web capture, dated 2026-10-16 |
 | `chapter-0076/` | Nebraska Revised Statutes, Chapter 76: Real property (1131 sections; missing 76-217.01, 76-272, 76-602, 76-1431.02, 76-1431.03, 76-1431.04, 76-2005, 76-2205.02, 76-2804, 76-3802, 76-3803, 76-3804, 76-3805, 76-3806, 76-3807, 76-3808, 76-3809) | 1 | Oldest version available: the Legislature's online text, each section from its newest web capture, dated 2026-10-28 |
 
-That is all the law this repository holds today. This is a first build: most chapters of the Nebraska Revised Statutes, the session laws and regulations are not in it, and it has no amendment history yet.
+That is all the law this repository holds today. Since 2026-11-30 it also holds session laws (`session-laws/`) and regulations (`administrative-code/`); see corpus.json for how much of the Revised Statutes is held. The statutes have no amendment history yet.
 
 ## Where the text comes from
 
